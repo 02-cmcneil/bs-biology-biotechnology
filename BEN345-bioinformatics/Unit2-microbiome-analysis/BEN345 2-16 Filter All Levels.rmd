@@ -1,0 +1,118 @@
+---
+title: "BEN345 2-16 Filter All Levels.rmd"
+author: "Collin McNeil"
+date: "2024-03-02"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = TRUE)
+```
+
+#read in files
+## all variable1 names are for Galaxy3-Non-consumer data
+## all variable2 names are for Galaxy4-Consumer data
+```{r}
+# path fixed: pointed at the data/ folder shipped alongside this script
+allTax1 <- read.table('data/Galaxy3-[Non-consumer__kraken2_(report)].tabular',
+                      sep='\t',fill = TRUE,
+                      colClasses=c('character','numeric'))
+allTax2 <- read.table('data/Galaxy4-[Consumer__kraken2_report_(standard)].tabular',
+                      sep='\t',fill = TRUE,
+                      colClasses=c('character','numeric'))
+```
+
+# create dataframes with just species rows and without s
+```{r}
+sRows1 <- allTax1[grepl("\\|s", allTax1[["V1"]]),]
+restTax1 <- allTax1[!grepl("\\|s", allTax1[["V1"]]),] # '!' omits species rows
+sRows2 <- allTax2[grepl("\\|s", allTax2[["V1"]]),]
+restTax2 <- allTax2[!grepl("\\|s", allTax2[["V1"]]),]
+```
+
+# format columns and write species data to files
+```{r}
+names(sRows1)<-c('Species','Count')
+names(sRows2)<-c('Species','Count')
+write.csv(sRows1,'Non-consumerSpecies.csv',row.names=FALSE, quote=FALSE)
+write.csv(sRows2,'ConsumerSpecies.csv',row.names=FALSE, quote=FALSE)
+```
+
+# create dataframe with just genus rows and one without g
+```{r}
+gRows1 <- restTax1[grepl("\\|g", restTax1[["V1"]]),]
+restTax1 <- restTax1[!grepl("\\|g", restTax1[["V1"]]),]
+gRows2 <- restTax2[grepl("\\|g", restTax2[["V1"]]),]
+restTax2 <- restTax2[!grepl("\\|g", restTax2[["V1"]]),]
+```
+
+# format columns and write genus data to files
+```{r}
+names(gRows1)<-c('Genus','Count')
+names(gRows2)<-c('Genus','Count')
+write.csv(gRows1,'Non-consumerGenus.csv',row.names=FALSE, quote=FALSE)
+write.csv(gRows2,'ConsumerGenus.csv',row.names=FALSE, quote=FALSE)
+```
+
+# create dataframe with just family rows and one without f
+```{r}
+fRows1 <- restTax1[grepl("\\|f", restTax1[["V1"]]),]
+restTax1 <- restTax1[!grepl("\\|f", restTax1[["V1"]]),]
+fRows2 <- restTax2[grepl("\\|f", restTax2[["V1"]]),]
+restTax2 <- restTax2[!grepl("\\|f", restTax2[["V1"]]),]
+```
+
+# format columns and write family data to files
+```{r}
+names(fRows1)<-c('Family','Count')
+names(fRows2)<-c('Family','Count')
+write.csv(fRows1,'Non-consumerFamily.csv',row.names=FALSE, quote=FALSE)
+write.csv(fRows2,'ConsumerFamily.csv',row.names=FALSE, quote=FALSE)
+```
+
+# create dataframe with just order rows and one without o
+```{r}
+oRows1 <- restTax1[grepl("\\|o", restTax1[["V1"]]),]
+restTax1 <- restTax1[!grepl("\\|o", restTax1[["V1"]]),]
+oRows2 <- restTax2[grepl("\\|o", restTax2[["V1"]]),]
+restTax2 <- restTax2[!grepl("\\|o", restTax2[["V1"]]),]
+```
+
+# format columns and write order data to files
+```{r}
+names(oRows1)<-c('Order','Count')
+names(oRows2)<-c('Order','Count')
+write.csv(oRows1,'Non-consumerOrder.csv',row.names=FALSE, quote=FALSE)
+write.csv(oRows2,'ConsumerOrder.csv',row.names=FALSE, quote=FALSE)
+```
+
+# create dataframe with just class rows and one without c
+```{r}
+cRows1 <- restTax1[grepl("\\|c", restTax1[["V1"]]),]
+restTax1 <- restTax1[!grepl("\\|c", restTax1[["V1"]]),]
+cRows2 <- restTax2[grepl("\\|c", restTax2[["V1"]]),]
+restTax2 <- restTax2[!grepl("\\|c", restTax2[["V1"]]),]
+```
+
+# format columns and write class data to files
+```{r}
+names(cRows1)<-c('Class','Count')
+names(cRows2)<-c('Class','Count')
+write.csv(cRows1,'Non-consumerClass.csv',row.names=FALSE, quote=FALSE)
+write.csv(cRows2,'ConsumerClass.csv',row.names=FALSE, quote=FALSE)
+```
+
+# create dataframe with just phylum rows
+```{r}
+pRows1 <- restTax1[grepl("\\|p", restTax1[["V1"]]),]
+pRows2 <- restTax2[grepl("\\|p", restTax2[["V1"]]),]
+```
+
+# format columns and write family data to files
+```{r}
+names(pRows1)<-c('Phylum','Count')
+names(pRows2)<-c('Phylum','Count')
+write.csv(pRows1,'Non-consumerPhylum.csv',row.names=FALSE, quote=FALSE)
+write.csv(pRows2,'ConsumerPhylum.csv',row.names=FALSE, quote=FALSE)
+```

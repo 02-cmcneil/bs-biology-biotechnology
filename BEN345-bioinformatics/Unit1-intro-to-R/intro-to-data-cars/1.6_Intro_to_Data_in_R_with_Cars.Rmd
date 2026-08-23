@@ -1,0 +1,39 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+```{r}
+data(mtcars)
+mtcars
+```
+1) List of all cars with 5 gears.
+
+```{r}
+subset(mtcars, gear == 5)
+```
+
+
+2) List of all cars with more than 200 hp.
+```{r}
+subset(mtcars, hp > 200)
+```
+
+
+3) List of all cars with less than 100 hp.
+
+```{r}
+subset(mtcars, hp < 100)
+```
+
+4) List of all 4 cylinder engine cars.
+
+```{r}
+subset(mtcars, cyl == 4)
+```
+
+5) List of all cars that don't have 4 cylinders.
+
+```{r}
+subset(mtcars, cyl != 4)
+```

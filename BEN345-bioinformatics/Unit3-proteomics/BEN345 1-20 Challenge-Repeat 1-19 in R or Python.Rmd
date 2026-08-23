@@ -1,0 +1,39 @@
+---
+title: "1-20 Challenge: Repeat 1-19 in R or Python"
+author: "Collin McNeil"
+date: "2024-03-26"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = T)
+```
+
+# read in tsv file
+```{r}
+# NOTE: 'data/olympics.tsv' was EXCLUDED from this repo (~36MB, over the size budget).
+# This is a public "120 years of Olympic history: athletes and results" style dataset
+# (commonly distributed via Kaggle). To run this script, download a similar
+# athlete-events TSV/CSV and place it at data/olympics.tsv.
+# path fixed: originally 'csv/olympics.tsv' (assumed the Unit 3 project root as the
+# working directory); pointed at the data/ folder shipped alongside this script
+olympics <- read.delim(file = 'data/olympics.tsv', sep = '\t', header = TRUE, fill = TRUE)
+olympics2 <- read.delim(file = 'data/olympics.tsv', sep = '\t', header = TRUE, fill = FALSE)
+```
+
+# 1: line/word/character count
+```{r}
+# line count
+line_count <- nrow(olympics)
+# word count
+count_words <- function(text){
+  sum(sapply(text, function(x){
+    if (is.na(x)){
+      return(0)  # Exclude NA values
+    } else {
+      return(length(unlist(strsplit(as.character(x), "\\s+"))))
+    }
+  }))
+}
+word_count <- sum(sapply(olympics, count_words))
+```

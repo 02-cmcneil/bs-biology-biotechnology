@@ -1,0 +1,34 @@
+---
+title: "BIO320L Multi-way ANOVA"
+author: "Collin McNeil"
+date: "2024-04-30"
+output: html_document
+---
+# load packages and data
+```{r setup, include=FALSE}
+library(tidyverse)
+library(broom)
+cell_density <- read.csv("BIO320L raw cell densities.csv", header = TRUE)
+```
+
+# fix the data structure
+```{r}
+str(cell_density)                     # check if 'Treatment' is a factor
+
+cell_density$Treatment <-
+    as.factor(cell_density$Treatment) # convert the 'Treatment' column to a factor because it's categorical data
+```
+
+# run the multi-way ANOVA
+```{r}
+anova_result <- aov(Cells_cm2 ~ Treatment, data = cell_density)
+
+anova_result %>% tidy() %>% select(p.value) # select for p-value
+```
+
+# p-value is < 0.05, continue to Tukey HSD
+```{r}
+tukey_result <- TukeyHSD(anova_result, 'Treatment', conf.level = 0.95)
+
+tukey_result
+```

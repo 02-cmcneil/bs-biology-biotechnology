@@ -1,0 +1,60 @@
+---
+title: BEN345 2.10 Reading Two Species Data Files into R and Reorganize to Make Data
+  Plottable
+author: "Collin McNeil"
+date: "2024-02-23"
+output: html_document
+---
+```{r}
+library(tidyverse, quietly = TRUE)
+```
+
+# read in files with species names and counts
+```{r}
+# path fixed: originally read from an absolute local path
+# ('Desktop/BEN345/Unit 2 Project/Non_Consumer_Species.csv' / 'Consumer_Species.csv').
+# Pointed at the data/ folder shipped alongside this script; filenames also normalized
+# to match the actual data files (non-consumer_species.csv / consumer_species.csv).
+sRows1 <- read.csv('data/non-consumer_species.csv') #sRows1 = non-consumer
+sRows2 <- read.csv('data/consumer_species.csv') #sRows2 = consumer
+```
+
+# sort data by count in each dataframe and create 'Other' category for species not in the top 30
+```{r}
+sRows1 <- arrange(sRows1,-Count)
+otherRow1 <- data.frame(Species=character(),
+                        Count=numeric())
+otherRow1[1,1] <-'Other'
+otherRow1[1,2] <- sum(sRows1[31:51,2]) #51 observations in non-consumer, changed to 31:51 for the cutoff
+topSpecies1 <- bind_rows(sRows1[1:30,],otherRow1)
+
+sRows2 <- arrange(sRows2,-Count)
+otherRow2 <- data.frame(Species=character(),
+                        Count=numeric())
+otherRow2[1,1] <-'Other'
+otherRow2[1,2] <- sum(sRows2[31:132,2]) #132 observations in consumer, changed to 31:132 for the cutoff
+topSpecies2 <- bind_rows(sRows2[1:30,],otherRow1)
+```
+
+# change the data from counts to percentages in both dataframes
+```{r}
+totalSample1 <- sum(topSpecies1$Count)
+totalSample2 <- sum(topSpecies2$Count)
+topSpecies1$Count <- topSpecies1$Count/totalSample1
+topSpecies2$Count <- topSpecies2$Count/totalSample2
+# tidy
+Sample1<-data.frame(Species = topSpecies1$Species,
+                    variable="Sample1",
+                    value=topSpecies1$Count)
+Sample2<-data.frame(Species = topSpecies2$Species,
+                    variable="Sample2",
+                    value=topSpecies2$Count)
+myData <- bind_rows(Sample1,Sample2)
+```
+
+# create taxonomic bar plot for species
+```{r}
+ggplot(myData, aes(x = variable, y = value, fill = Species)) +
+    geom_bar(stat = "identity") +
+  theme(legend.text = element_text(color="red", size = 6))
+```

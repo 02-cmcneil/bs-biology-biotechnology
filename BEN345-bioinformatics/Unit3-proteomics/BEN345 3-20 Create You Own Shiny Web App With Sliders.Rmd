@@ -1,0 +1,53 @@
+---
+title: "BEN345 2-20 Create Your Own Shiny Web App With Sliders"
+author: "Collin McNeil"
+date: "2024-04-12"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = T)
+install.packages("shiny")
+library(shiny)
+install.packages("shinydashboard")
+library(shinydashboard)
+```
+
+```{r}
+ui <- dashboardPage(
+  dashboardHeader(title = "Explore MSStats Comparison Results"),
+  dashboardSidebar(
+    fileInput("data_file", "Choose .tabular comparison result data",
+              accept = c(".tabular")),
+    sliderInput("pvalue", "P-value Cutoff", min = 0, max = 0.1, value = 0.05),
+    sliderInput("FC_cutoff", "Fold Change Cutoff", min = 0.1, max = 5, value = 0.8)
+  ),
+  dashboardBody(
+    tableOutput("protein_table")
+  )
+)
+
+server <- function(input, output) {
+  # Read the uploaded file
+  data <- reactive({
+    inFile <- input$data_file
+    if (is.null(inFile))
+      return(NULL)
+    read.table(inFile$datapath, header = TRUE)
+  })
+
+  # Filter data based on input and select only the desired columns
+  filtered_data <- reactive({
+    if (is.null(data()))
+      return(NULL)
+    data()[data()$pvalue <= input$pvalue & abs(data()$log2FC) >= input$FC_cutoff, c("Protein", "log2FC", "pvalue")]
+  })
+
+  # Output table
+  output$protein_table <- renderTable({
+    filtered_data()
+  })
+}
+
+shinyApp(ui, server)
+```

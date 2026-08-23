@@ -1,0 +1,44 @@
+---
+title: "BEN345 3-17 Read tabular File From 3-13 Into R and Clean Data"
+author: "Collin McNeil"
+date: "2024-04-10"
+output: html_document
+---
+# step 1: tidyverse
+```{r setup, include=FALSE}
+library(tidyverse, quietly = T)
+```
+
+# step 2: read in .tabular file
+```{r}
+# path fixed: pointed at the data/ folder shipped alongside this script
+mySig <- read.table("data/Galaxy16-[MSstats__Comparison_Result].tabular",
+                    sep = "\t",
+                    header = TRUE)
+mySig1 <- mySig %>% filter(adj.pvalue <0.05) # manually filter adjusted P-value < 0.05
+```
+
+# step 3: simplify columns
+```{r}
+myCol <- c(1, 3, 7)
+mySig2 <- mySig1[,myCol]
+```
+
+# step 4: remove rows that contain NA
+```{r}
+mySig3 <- mySig2[complete.cases(mySig2),]
+```
+
+# step 5: replace rownames with protein IDs and delete the first column
+```{r}
+rownames(mySig3) <- mySig3$Protein
+mySig3 <- mySig3[,-1]
+```
+
+# step 6: write as a csv file
+```{r}
+write.csv(mySig3,
+          'McNeil_significant.csv',
+          row.names = TRUE,
+          quote = FALSE)
+```

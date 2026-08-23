@@ -1,0 +1,25 @@
+---
+title: "1.7 Merging and Subsetting Dataframes"
+author: "Collin McNeil"
+date: "2024-02-02"
+output: html_document
+---
+
+#Read in two files that both have Gene.Stable.ID as a column
+myPhenotype <- read.csv('Phenotype.csv')
+myTranscripts <- read.csv('Transcripts.csv')
+
+#Merge dataframes by Gene.Stable.ID
+myMerge <- merge(myTranscripts, myPhenotype, by="Gene.stable.ID")
+
+#Use subset to get only rows with one phenotype
+#I chose Frizzle, change to another phenotype for your assignment
+myDuplexcomb <- subset(myMerge, myMerge$Phenotype.description=="Duplex comb")
+
+myFrizzle <- subset(myMerge, myMerge$Phenotype.description=="Frizzle")
+
+# upload without quotes or row names
+
+write.csv(myDuplexcomb, "myDuplexcomb.csv", quote = FALSE, row.names = FALSE)
+
+write.csv(myFrizzle, "myFrizzle.csv")

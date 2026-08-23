@@ -1,0 +1,624 @@
+refsnp_id,allele,associated_gene,phenotype_description,clinical_significance,associated_variant_risk_allele
+rs8453,G/T,AMPD1,NRAS,CASDE1,Autism,benign,rs8453-G; rs926938-A
+rs115466046,C/T,KCNJ10,Autism,uncertain significance,benign,likely benign,T
+rs3918290,C/A/G/T,DPYD,Autism,uncertain significance,likely pathogenic,pathogenic,drug response,T
+rs542684385,A/C/G,AMPD1,Autism,uncertain significance,C
+rs572362619,T/A,AMPD1,Autism,uncertain significance,A
+rs587779369,G/C,AMPD1,Autism,uncertain significance,C
+rs587779370,G/A,AMPD1,Autism,uncertain significance,A
+rs587779371,G/A,AMPD1,Autism,likely benign,A
+rs587779372,G/A,AMPD1,Autism,uncertain significance,A
+rs587779373,G/C,AMPD1,Autism,uncertain significance,C
+rs587779374,G/A,AMPD1,Autism,uncertain significance,A
+rs587779375,G/A/C,AMPD1,Autism,uncertain significance,C
+rs587779376,G/A,AMPD1,Autism,likely benign,A
+rs587779377,A/T,AMPD1,Autism,likely benign,T
+rs587779378,C/T,AMPD1,Autism,uncertain significance,T
+rs587779379,C/A/G/T,AMPD1,Autism,uncertain significance,T
+rs762635516,T/G,RERE,Autism,uncertain significance,G
+rs765379963,G/A,TMCO1,Autism,pathogenic,A
+rs796051883,A/C,LAMB3,Autism,uncertain significance,C
+rs1571164333,G/A,RPE65,Autism,pathogenic,A
+rs2101678782,T/C,COL11A1,Autism,likely pathogenic,C
+rs121917994,C/T,SCN1A,LOC102724058,Autism,not provided,likely pathogenic,pathogenic,T
+rs121918817,C/T,SCN1A,Autism,uncertain significance,not provided,benign,likely benign,likely pathogenic,pathogenic,T
+rs121918818,A/G,SCN1A,LOC102724058,Autism,uncertain significance,benign,likely benign,G
+rs371925699,G/A,DNAH7,Autism,uncertain significance,A
+rs758905362,T/A,MYT1L,Autism,uncertain significance,A
+rs768407867,C/T,CHRNA1,Autism,likely pathogenic,pathogenic,T
+rs794726827,C/A/G/T,SCN1A,Autism,pathogenic,T
+rs797046133,C/A/T,NR4A2,Autism,benign,A
+rs1679434397,C/A/T,PTPN4,Autism,uncertain significance,A
+rs568763160,G/A,NLGN1,Autism,uncertain significance,A
+rs777992018,C/A/G/T,SETD2,Autism,uncertain significance,T
+rs1057518999,A/C/G,FOXP1,Autism,likely pathogenic,G
+rs1060499733,A/G,DHX30,Autism,likely pathogenic,pathogenic,G
+rs1559619762,C/G,FOXP1,Autism,pathogenic,G
+rs1576352885,CAGACAGA/CAGA,MSL2,Autism,uncertain significance,TCTG
+rs1577059692,C/T,AP2M1,Autism,likely pathogenic,pathogenic,T
+rs398124401,G/A/C/T,SRD5A3,Autism,likely pathogenic,pathogenic,A
+rs775542349,G/A,WDFY3,WDFY3-AS1,Autism,uncertain significance,A
+rs1560630597,G/C,CENPE,Autism,uncertain significance,C
+rs2095969252,C/A/G,ANK2,Autism,uncertain significance,G
+rs2110935239,T/G,NAA15,Autism,pathogenic,G
+rs587784105,G/A,NSD1,Autism,pathogenic,A
+rs944775553,T/A/C,TRIO,Autism,uncertain significance,C
+rs1750025322,C/A,CHD1,Autism,uncertain significance,A
+rs2150159210,A/G,DDX46,Autism,uncertain significance,G
+rs563243550,C/G,IRAK1BP1,PHIP,Autism,uncertain significance,likely benign,G
+rs779757878,A/G/T,NUS1,Autism,uncertain significance,G
+rs200428576,C/G,RELN,Autism,uncertain significance,likely benign,G
+rs538005366,CCACCACCACCACCACCACCACCACC/CCACCACC/CCACCACCACC/CCACCACCACCACC/CCACCACCACCACCACC/CCACCACCACCACCACCACC/CCACCACCACCACCACCACCACC/CCACCACCACCACCACCACCACCACCACC/CCACCACCACCACCACCACCACCACCACCACC/CCACCACCACCACCACCACCACCACCACCACCACC,AUTS2,Autism,uncertain significance,benign,likely benign,ACCACCACCACCACCACCACCACCACC
+rs374232523,G/A/T,RELN,Autism,uncertain significance,likely benign,A
+rs777486607,T/A,SHH,Autism,likely pathogenic,A
+rs1131692228,C/T,ACTL6B,Autism,uncertain significance,likely pathogenic,pathogenic,T
+rs1562851259,T/C,ACTL6B,Autism,uncertain significance,likely pathogenic,C
+rs1791617298,C/T,TRRAP,Autism,uncertain significance,T
+rs2091568246,A/C,KMT2C,Autism,uncertain significance,C
+rs2116737208,C/T,STX1A,Autism,pathogenic,T
+rs796053356,G/A,STXBP1,Autism,uncertain significance,likely pathogenic,pathogenic,A
+rs796053370,G/A/T,STXBP1,Autism,pathogenic,T
+rs2131280889,C/G,GRIN1,Autism,uncertain significance,G
+rs2136274679,A/G,EHMT1,Autism,uncertain significance,G
+rs112339619,G/A,ANK3,ANK3-DT,Autism,uncertain significance,A
+rs375050420,A/C,ANK3,Autism,uncertain significance,C
+rs397514627,C/A/G/T,CAMK2G,Autism,likely pathogenic,pathogenic,G
+rs876660634,A/C/G/T,PTEN,Autism,likely pathogenic,pathogenic,G
+rs2137155220,C/A/G/T,TCF7L2,Autism,pathogenic,T
+rs11237599,C/A/T,SHANK2,Autism,uncertain significance,benign,T
+rs117843717,C/T,SHANK2,Autism,uncertain significance,benign,likely benign,T
+rs113262375,G/A,SHANK2,Autism,uncertain significance,A
+rs146580493,C/A/G/T,SHANK2,Autism,uncertain significance,T
+rs149996975,G/A,SHANK2,Autism,uncertain significance,A
+rs150390440,G/A,NRXN2,Autism,uncertain significance,A
+rs201199439,A/T,DEPDC7,Autism,uncertain significance,T
+rs782240808,G/A/C/T,SHANK2,Autism,uncertain significance,A
+rs202228620,G/C,GNS,Autism,uncertain significance,C
+rs1085307999,T/A/C,SCN8A,Autism,uncertain significance,likely pathogenic,C
+rs12432103,A/G,NRXN3,Autism,uncertain significance,G
+rs200835381,G/A,BCL11B,Autism,uncertain significance,A
+rs117696080,G/A,NRXN3,Autism,uncertain significance,A
+rs766530029,C/G/T,EXOC3L4,Autism,uncertain significance,G
+rs769211538,C/A/G/T,NRXN3,Autism,uncertain significance,T
+rs1055883888,C/G,CHD8,Autism,uncertain significance,G
+rs1555318552,G/A,CHD8,Autism,pathogenic,A
+rs1887944313,A/G,CHD8,Autism,uncertain significance,G
+rs147282197,C/G,POLG,POLGARF,Autism,uncertain significance,likely benign,likely pathogenic,G
+rs200983489,T/G,CPEB1-AS1,AP3B2,Autism,uncertain significance,G
+rs552582918,C/T,MAGEL2,Autism,uncertain significance,likely benign,T
+rs797046134,T/C,ALDH1A3-AS1,ALDH1A3,Autism,likely pathogenic,C
+rs864309507,T/C,SNHG14,UBE3A,Autism,uncertain significance,C
+rs1010772312,C/T,SIN3A,Autism,uncertain significance,T
+rs2141798346,G/C,PRTG,Autism,uncertain significance,C
+rs1034310028,G/A,SETD1A,Autism,uncertain significance,A
+rs1555648296,G/GGCTGCCCCGCAG,GAS8-AS1,GAS8,Autism,likely benign,GCTGCCCCGCAG
+rs754747576,A/T,TLK2,Autism,uncertain significance,T
+rs758083465,G/A/C/T,MYBBP1A,Autism,uncertain significance,A
+rs758150597,C/T,CHD3,Autism,uncertain significance,T
+rs797046135,C/T,FOXN1,Autism,likely pathogenic,T
+rs1371779157,T/G,MINK1,Autism,uncertain significance,G
+rs1567871600,G/A,ATP6V0A1,Autism,uncertain significance,likely pathogenic,pathogenic,A
+rs2060557128,C/A/G/T,NCOR1,Autism,uncertain significance,G
+rs1569106508,C/T,KATNAL2,Autism,uncertain significance,T
+rs1555740650,G/T,PRR12,Autism,pathogenic,T
+rs1969025340,G/T,KMT2B,Autism,likely pathogenic,T
+rs1977288029,A/G,SEMA6B,Autism,uncertain significance,G
+rs2083259164,G/A,FZR1,Autism,uncertain significance,likely pathogenic,A
+rs111392970,C/A/G/T,EEF1A2,Autism,uncertain significance,benign,T
+rs918131106,C/T,BRWD1,Autism,uncertain significance,T
+rs190351859,G/A,CLTCL1,Autism,benign,A
+rs121908680,A/C,PLA2G6,Autism,uncertain significance,likely pathogenic,pathogenic,C
+rs201973139,C/G,SHANK3,Autism,uncertain significance,G
+rs367676023,C/A/T,SHANK3,Autism,uncertain significance,benign,likely benign,T
+rs906873431,C/A/G/T,SHANK3,Autism,uncertain significance,likely benign,G
+rs1005062028,A/G,SHANK3,Autism,uncertain significance,G
+rs1264636649,C/T,SHANK3,Autism,uncertain significance,likely benign,T
+rs1569149539,G/C,TCF20,Autism,pathogenic,C
+rs2147031368,C/T,CECR2,Autism,uncertain significance,T
+rs149367480,G/A,PLXNA3,Autism,uncertain significance,A
+rs201893287,T/C,CDKL5,Autism,uncertain significance,benign,likely benign,C
+rs755919316,G/A,MAOA,Autism,uncertain significance,A
+rs768629864,G/A/T,SRPX2,Autism,uncertain significance,T
+rs778220343,A/G,BCORL1,Autism,uncertain significance,G
+rs1057518993,G/A,IQSEC2,Autism,likely pathogenic,A
+rs1057519440,G/A,GSPT2,Autism,pathogenic,A
+rs2063865427,T/A,DDX3X,Autism,uncertain significance,A
+rs2065158858,G/C,NAA10,Autism,uncertain significance,C
+rs2147320389,A/C,ARX,Autism,uncertain significance,C
+rs142860188,A/C,POGZ,Autism spectrum disorder,benign,likely benign,association,C
+rs143241566,C/T,GATAD2B,Autism spectrum disorder,uncertain significance,T
+rs267598016,G/A,POGZ,Autism spectrum disorder,uncertain significance,association,A
+rs375045125,T/C,POGZ,Autism spectrum disorder,association,C
+rs376223781,C/A/T,ASH1L,Autism spectrum disorder,likely benign,T
+rs370498156,T/C/G,POGZ,Autism spectrum disorder,association,G
+rs202098093,G/A,POGZ,Autism spectrum disorder,association,A
+rs548226228,G/A/T,POGZ,Autism spectrum disorder,association,A
+rs561369202,T/C,POGZ,Autism spectrum disorder,association,C
+rs574335012,G/C,POGZ,Autism spectrum disorder,association,C
+rs574158925,T/A/C,POGZ,Autism spectrum disorder,likely benign,association,C
+rs373783340,G/A,POGZ,Autism spectrum disorder,association,A
+rs752798900,C/T,POGZ,Autism spectrum disorder,likely benign,association,T
+rs756483529,C/G/T,POGZ,Autism spectrum disorder,uncertain significance,association,T
+rs756691187,C/G,POGZ,Autism spectrum disorder,association,G
+rs749270162,T/C,POGZ,Autism spectrum disorder,association,C
+rs749548928,T/C/G,POGZ,Autism spectrum disorder,association,G
+rs760059077,C/T,POGZ,Autism spectrum disorder,association,T
+rs760186894,G/A,KDM5B,Autism spectrum disorder,uncertain significance,pathogenic,A
+rs760211123,T/C,POGZ,Autism spectrum disorder,likely benign,association,C
+rs754532606,C/T,POGZ,Autism spectrum disorder,association,T
+rs758432471,C/A/G/T,GNB1,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs763820362,C/T,POGZ,Autism spectrum disorder,association,T
+rs770338663,C/G/T,KCNA2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs769581210,T/C,POGZ,Autism spectrum disorder,association,C
+rs778792467,G/C,POGZ,Autism spectrum disorder,association,C
+rs866632178,C/T,POGZ,Autism spectrum disorder,association,T
+rs888864913,C/T,POGZ,Autism spectrum disorder,uncertain significance,association,T
+rs772572695,C/A/T,POGZ,Autism spectrum disorder,association,T
+rs753214391,C/T,POGZ,Autism spectrum disorder,association,T
+rs754183397,C/A,SPEN,Autism spectrum disorder,likely benign,A
+rs926772662,G/A,POGZ,Autism spectrum disorder,uncertain significance,likely benign,association,A
+rs976505238,C/T,SPEN,Autism spectrum disorder,likely benign,T
+rs998675361,G/A/C,POGZ,Autism spectrum disorder,association,C
+rs1017867504,G/A,ASH1L,Autism spectrum disorder,likely benign,A
+rs1048810133,A/G,SPEN,Autism spectrum disorder,likely benign,G
+rs1276388879,A/C/G,POGZ,Autism spectrum disorder,association,C
+rs1327610437,C/T,ARID1A,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1372713010,G/A,POGZ,Autism spectrum disorder,association,A
+rs1418634444,T/C,POGZ,Autism spectrum disorder,association,C
+rs1452048149,C/T,POGZ,Autism spectrum disorder,association,T
+rs1476293577,G/A/C,POGZ,Autism spectrum disorder,association,C
+rs1484207450,A/G,POGZ,Autism spectrum disorder,association,G
+rs1557863430,T/C,POGZ,Autism spectrum disorder,association,C
+rs1557863440,T/C,POGZ,Autism spectrum disorder,association,C
+rs1557863546,T/A/C,POGZ,Autism spectrum disorder,association,A
+rs1557867853,G/A/C,POGZ,Autism spectrum disorder,association,A
+rs1557870645,C/T,POGZ,Autism spectrum disorder,association,T
+rs1557874046,T/G,POGZ,Autism spectrum disorder,association,G
+rs1557901347,G/C,POGZ,Autism spectrum disorder,association,C
+rs1557902023,G/C,POGZ,Autism spectrum disorder,association,C
+rs1557909572,G/C,POGZ,Autism spectrum disorder,association,C
+rs1557909821,A/G,POGZ,Autism spectrum disorder,association,G
+rs1557910728,T/C,POGZ,Autism spectrum disorder,association,C
+rs1557911386,T/A,POGZ,Autism spectrum disorder,association,A
+rs1557916296,C/A,POGZ,Autism spectrum disorder,association,A
+rs1557935477,G/T,POGZ,Autism spectrum disorder,association,T
+rs1553248081,C/T,PBX1,Autism spectrum disorder,pathogenic,T
+rs1569660908,C/T,SKI,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1641565884,G/A,RERE,Autism spectrum disorder,likely pathogenic,A
+rs1653514334,C/A/T,POGZ,Autism spectrum disorder,likely pathogenic,A
+rs1656790377,C/T,KDM5B,Autism spectrum disorder,likely benign,T
+rs566239612,C/A/T,NR4A2,Autism spectrum disorder,likely benign,A
+rs759747476,G/A,DNMT3A,Autism spectrum disorder,likely pathogenic,A
+rs767240461,G/A,CUL3,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs777366463,C/G/T,MYT1L,Autism spectrum disorder,likely benign,G
+rs781761645,A/G,BIRC6,Autism spectrum disorder,association,G
+rs878926127,G/A,PKP4,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1553518509,C/T,MBD5,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1553568833,G/A,SCN2A,Autism spectrum disorder,pathogenic,A
+rs1553578503,C/T,SCN2A,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1574390972,T/G,ASXL2,Autism spectrum disorder,likely pathogenic,G
+rs1662975878,G/A,KCNS3,Autism spectrum disorder,association,A
+rs1674056899,A/C/G/T,DNMT3A,Autism spectrum disorder,not provided,G
+rs1692190479,T/A,LOC126806462,SATB2,Autism spectrum disorder,likely pathogenic,A
+rs2105571544,C/A,MBD5,Autism spectrum disorder,pathogenic,A
+rs2149307214,T/C,DNMT3A,Autism spectrum disorder,not provided,likely pathogenic,pathogenic,C
+rs368536894,C/T,TRANK1,Autism spectrum disorder,association,T
+rs761674987,G/A/C,SMARCC1,Autism spectrum disorder,uncertain significance,A
+rs774671060,G/A/C/T,SETD2,Autism spectrum disorder,likely benign,likely pathogenic,A
+rs886039770,G/A,TOP2B,Autism spectrum disorder,likely pathogenic,A
+rs794726860,C/T,SLC6A1,Autism spectrum disorder,not provided,likely pathogenic,pathogenic,T
+rs1336350265,G/T,CNTN6,Autism spectrum disorder,likely pathogenic,T
+rs1444726256,T/C,SETD2,Autism spectrum disorder,likely benign,C
+rs2037908174,C/T,FOXP1,Autism spectrum disorder,uncertain significance,likely benign,T
+rs2078720428,G/T,TRANK1,Autism spectrum disorder,association,T
+rs2093409295,T/G,QRICH1,Autism spectrum disorder,uncertain significance,G
+rs121912562,G/A/C/T,NR3C2,Autism spectrum disorder,pathogenic,A
+rs1176144832,G/A/C/T,ANK2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1332992306,A/C/G/T,NAA15,Autism spectrum disorder,uncertain significance,G
+rs1729501441,G/C,WDFY3,Autism spectrum disorder,likely benign,C
+rs1749810683,T/A,WDFY3,WDFY3-AS1,Autism spectrum disorder,likely pathogenic,A
+rs780426892,C/T,TRIO,Autism spectrum disorder,likely benign,T
+rs796052728,G/A,MEF2C,Autism spectrum disorder,uncertain significance,likely pathogenic,pathogenic,A
+rs796052733,G/A,MEF2C,Autism spectrum disorder,pathogenic,A
+rs779844024,C/A/G/T,TRIO,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1456737648,G/A/T,SLC9A3,Autism spectrum disorder,uncertain significance,association,A
+rs1561315170,G/T,MAP1B,Autism spectrum disorder,pathogenic,risk factor,T
+rs1561824498,C/A,MEF2C,Autism spectrum disorder,pathogenic,A
+rs1561846159,G/A,GRIA1,Autism spectrum disorder,not provided,likely pathogenic,pathogenic,A
+rs1580026238,C/T,MAP1B,Autism spectrum disorder,likely pathogenic,pathogenic,risk factor,T
+rs2127639991,A/G,RANBP17,LOC110120747,Autism spectrum disorder,uncertain significance,G
+rs2150279471,C/T,CAMK2A,Autism spectrum disorder,uncertain significance,T
+rs560702162,G/A/C/T,RIMS1,Autism spectrum disorder,likely pathogenic,A
+rs753204166,G/A,PHIP,Autism spectrum disorder,likely benign,A
+rs794727977,C/A/G/T,ARID1B,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1254821821,C/T,RPS6KA2,Autism spectrum disorder,association,T
+rs1554301257,C/T,ARID1B,Autism spectrum disorder,likely pathogenic,T
+rs1805615555,TG/AA,SYNCRIP,Autism spectrum disorder,association,AA
+rs1808543772,A/G,SYNCRIP,Autism spectrum disorder,association,G
+rs35452727,C/A/G/T,CAMK2B,Autism spectrum disorder,uncertain significance,benign,A
+rs145586647,C/A/T,AEBP1,Autism spectrum disorder,benign,likely pathogenic,A
+rs371512835,G/A/T,CNTNAP2,Autism spectrum disorder,uncertain significance,pathogenic,A
+rs759674872,C/T,KMT2C,Autism spectrum disorder,uncertain significance,T
+rs746964903,C/A/T,ACTL6B,Autism spectrum disorder,pathogenic,A
+rs779551787,G/A,SDK1,Autism spectrum disorder,association,A
+rs986702153,C/T,ACTL6B,Autism spectrum disorder,pathogenic,T
+rs1019760354,G/A,KMT2C,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1057519632,G/A,CDK13,Autism spectrum disorder,pathogenic,A
+rs1396313317,G/A/C,CNTNAP2,Autism spectrum disorder,likely pathogenic,C
+rs1585016242,G/A,UBN2,Autism spectrum disorder,likely pathogenic,A
+rs1791806791,A/G/T,AUTS2,Autism spectrum disorder,uncertain significance,T
+rs2092273693,C/A/G/T,KMT2C,Autism spectrum disorder,likely benign,G
+rs2131333638,G/A,ACTL6B,Autism spectrum disorder,pathogenic,A
+rs2131334872,T/G,ACTL6B,Autism spectrum disorder,pathogenic,G
+rs2131335751,G/A,ACTL6B,Autism spectrum disorder,pathogenic,A
+rs752040819,G/A/C,TRAPPC9,Autism spectrum disorder,uncertain significance,likely pathogenic,pathogenic,A
+rs763632823,G/A,TRAPPC9,Autism spectrum disorder,uncertain significance,likely pathogenic,A
+rs775502608,G/A,KCNK9,Autism spectrum disorder,association,A
+rs1811902928,T/G,CSMD1,Autism spectrum disorder,association,G
+rs1822869930,G/A,KAT6A,Autism spectrum disorder,likely pathogenic,A
+rs2295926,T/C/G,GABBR2,ANKS6,GALNT12,Autism spectrum disorder,benign,G
+rs118203493,G/A/C/T,TSC1,Autism spectrum disorder,uncertain significance,not provided,benign,likely benign,T
+rs118203518,G/A/C/T,TSC1,Autism spectrum disorder,uncertain significance,not provided,benign,likely benign,A
+rs199620268,A/C/G/T,TSC1,Autism spectrum disorder,uncertain significance,not provided,benign,likely benign,C
+rs1398517498,G/A,PTCH1,LOC100507346,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1564492351,G/A/C/T,NTRK2,Autism spectrum disorder,uncertain significance,A
+rs1833577774,G/C/T,GRIN1,Autism spectrum disorder,likely benign,C
+rs1857812190,G/T,SPTAN1,Autism spectrum disorder,likely benign,T
+rs1841141204,C/T,STXBP1,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs777927734,A/G,EBF3,Autism spectrum disorder,likely benign,G
+rs760111391,C/T,SMC3,Autism spectrum disorder,uncertain significance,likely pathogenic,T
+rs760538597,C/A/G/T,CACNB2,Autism spectrum disorder,uncertain significance,T
+rs1064794848,C/T,HK1,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1832871459,CACA/CA,LARP4B,Autism spectrum disorder,association,TG
+rs1834606114,C/A,UPF2,Autism spectrum disorder,association,A
+rs1845099509,G/A,UNC5B,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1854516687,C/T,ZMIZ1,Autism spectrum disorder,likely benign,T
+rs513996,T/A/G,SHANK2,Autism spectrum disorder,likely benign,A
+rs2154625,A/C/T,SHANK2,Autism spectrum disorder,likely benign,C
+rs3020047,T/A/C,SHANK2,Autism spectrum disorder,likely benign,C
+rs77851214,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs78378706,A/G,SHANK2,Autism spectrum disorder,uncertain significance,G
+rs61885874,G/A/C,SHANK2,Autism spectrum disorder,likely benign,C
+rs7926203,G/A,SHANK2,Autism spectrum disorder,likely benign,A
+rs117706585,G/A/C,SHANK2,Autism spectrum disorder,likely benign,A
+rs141515578,G/A/C,KMT2A,Autism spectrum disorder,uncertain significance,likely pathogenic,A
+rs150577695,A/C/G,GRIA4,Autism spectrum disorder,likely benign,C
+rs150944234,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs73521173,C/T,SHANK2,Autism spectrum disorder,likely benign,T
+rs75938961,C/T,SHANK2,Autism spectrum disorder,likely benign,T
+rs76014490,G/A,SHANK2,Autism spectrum disorder,likely benign,A
+rs147625536,G/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs148065633,G/A/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs55678639,A/G,SHANK2,Autism spectrum disorder,likely benign,G
+rs189053721,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs200821952,T/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs200995537,T/C/G,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs201642016,C/T,SHANK2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs183556625,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs373379917,G/A,SHANK2,Autism spectrum disorder,uncertain significance,likely benign,A
+rs375712202,C/T,HEPACAM,Autism spectrum disorder,likely pathogenic,T
+rs376267466,G/A/C,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs377135249,G/A/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs370309110,G/A,KIRREL3,Autism spectrum disorder,uncertain significance,A
+rs371429377,A/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs529058522,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs529300603,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs368652424,C/T,SHANK2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs561132233,G/A/T,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs568385491,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs568643386,G/A/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs568990616,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs749039621,G/A/T,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs753713581,C/T,PGAP2,Autism spectrum disorder,likely benign,T
+rs773312950,C/G/T,KIRREL3,Autism spectrum disorder,association,T
+rs759913983,C/A/T,RRP8,Autism spectrum disorder,association,T
+rs777078963,CTCT/CT,LOC105980003,ELP4,Autism spectrum disorder,likely benign,AG
+rs769088023,G/A,TUB,Autism spectrum disorder,association,A
+rs782210973,G/A/C/T,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs879971097,G/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1041628240,T/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs1170275107,T/C/G,SHANK2,Autism spectrum disorder,uncertain significance,G
+rs1209216340,G/A/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs1207842035,T/C,DEAF1,Autism spectrum disorder,likely benign,C
+rs1231310174,C/G,DPF2,Autism spectrum disorder,likely benign,G
+rs1357516309,C/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1376886285,A/G,KMT2A,Autism spectrum disorder,uncertain significance,G
+rs1415420832,C/T,DEAF1,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1463147374,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs1555028104,C/G,KMT5B,Autism spectrum disorder,uncertain significance,likely pathogenic,G
+rs1555093271,C/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1555093479,C/A/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1555093950,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs1555094158,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs1555094289,C/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1555094335,T/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs1564950387,A/C,DEAF1,Autism spectrum disorder,likely pathogenic,C
+rs1565526121,G/A,SHANK2,Autism spectrum disorder,uncertain significance,likely pathogenic,A
+rs1590704143,G/C,SHANK2,Autism spectrum disorder,uncertain significance,C
+rs1590704391,C/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1591470586,A/G,SHANK2,Autism spectrum disorder,uncertain significance,G
+rs1591486517,C/T,SHANK2,Autism spectrum disorder,uncertain significance,T
+rs1591487375,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs1591489959,G/A,SHANK2,Autism spectrum disorder,uncertain significance,A
+rs1941663554,T/C,GRM5,Autism spectrum disorder,association,C
+rs2134275196,G/A,SHANK2,Autism spectrum disorder,not provided,pathogenic,A
+rs138175128,G/A,ARID2,Autism spectrum disorder,likely benign,A
+rs786205755,G/A,CACNA1C,Autism spectrum disorder,uncertain significance,likely benign,A
+rs1213669151,G/A/C/T,KMT2D,Autism spectrum disorder,likely benign,C
+rs1275488821,G/A/C/T,KMT2D,Autism spectrum disorder,likely benign,C
+rs1592919048,C/T,MED13L,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs1942477045,T/C,SOX5,Autism spectrum disorder,likely benign,C
+rs2044635183,A/G,ACACB,Autism spectrum disorder,association,G
+rs2120364655,A/C/G/T,KMT2D,Autism spectrum disorder,likely benign,G
+rs2137703910,A/T,KMT2D,Autism spectrum disorder,likely benign,T
+rs75184679,G/A,RNASEH2B,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs368879058,G/A/T,SLITRK5,Autism spectrum disorder,association,T
+rs1939401816,T/C,CLSTN3,Autism spectrum disorder,association,C
+rs755839325,T/A,NALCN,Autism spectrum disorder,likely benign,A
+rs1473886214,C/A/T,SLITRK5,Autism spectrum disorder,association,T
+rs2045687348,G/A,NALCN,Autism spectrum disorder,association,A
+rs141925609,A/C,DYNC1H1,Autism spectrum disorder,uncertain significance,likely benign,likely pathogenic,C
+rs371294659,G/A/C/T,CHD8,Autism spectrum disorder,uncertain significance,A
+rs774688629,T/C,UNC79,Autism spectrum disorder,uncertain significance,C
+rs770451110,G/A,DYNC1H1,Autism spectrum disorder,uncertain significance,likely benign,likely pathogenic,A
+rs773319640,C/T,DYNC1H1,Autism spectrum disorder,uncertain significance,T
+rs1064795655,C/A,CHD8,Autism spectrum disorder,not provided,likely pathogenic,A
+rs1131691548,G/A,CHD8,Autism spectrum disorder,pathogenic,A
+rs1372483405,TCATCATCATC/TCATCATC,CHD8,Autism spectrum disorder,likely benign,ATCATC
+rs1454466097,G/A,CHD8,Autism spectrum disorder,pathogenic,A
+rs1555314944,G/A,CHD8,Autism spectrum disorder,pathogenic,A
+rs1594344233,T/C,CHD8,Autism spectrum disorder,likely pathogenic,pathogenic,risk factor,C
+rs1566403576,T/G,CHD8,Autism spectrum disorder,likely benign,G
+rs1595127294,C/A,CDC42BPB,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs1888123647,C/T,CHD8,Autism spectrum disorder,uncertain significance,T
+rs2139474867,C/T,CHD8,Autism spectrum disorder,not provided,T
+rs705,T/A/C/G,SNURF,SNRPN,SNHG14,Autism spectrum disorder,benign,likely benign,C
+rs7170796,T/C,SNRPN,SNHG14,Autism spectrum disorder,likely benign,C
+rs426541,C/A/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,benign,T
+rs56684653,G/A/C,SNRPN,SNHG14,Autism spectrum disorder,likely benign,A
+rs58890023,A/G,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,G
+rs75184959,G/A,SNURF,SNRPN,SNHG14,Autism spectrum disorder,likely benign,A
+rs142583293,G/A/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,A
+rs80135925,C/A/T,SNRPN,SNHG14,Autism spectrum disorder,likely benign,T
+rs112560608,A/G,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,benign,G
+rs190439178,T/G,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,G
+rs371808119,C/G/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,G
+rs372295822,C/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs373215950,T/C,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,likely benign,C
+rs727504317,G/A/C/T,MAP2K1,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs753168128,G/A/T,ATP10A,Autism spectrum disorder,association,T
+rs763736287,G/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs765651266,A/C/G/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs776280755,C/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs796320749,C/T,THBS1,Autism spectrum disorder,association,T
+rs886051010,T/A/C,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,A
+rs886051011,T/C,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,C
+rs886051012,C/A,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,A
+rs886051013,C/A/T,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,A
+rs886051015,T/C,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,C
+rs886051016,C/A/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs886051017,C/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs886051018,G/A,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,A
+rs886051019,C/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs886051020,C/T,SNURF,SNRPN,SNHG14,Autism spectrum disorder,uncertain significance,T
+rs1006465697,C/T,CHD2,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1380480578,G/A,STARD9,Autism spectrum disorder,association,A
+rs1416564508,G/A,DMXL2,Autism spectrum disorder,association,A
+rs2082749902,G/C/T,SPG11,Autism spectrum disorder,uncertain significance,association,C
+rs45474795,G/A/T,TSC2,Autism spectrum disorder,not provided,benign,likely benign,T
+rs201206500,G/A/C/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,likely benign,A
+rs397514898,C/G/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,T
+rs397514908,G/A/C/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,T
+rs397515038,A/C,TSC2,Autism spectrum disorder,not provided,C
+rs397515077,C/A/G/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,T
+rs397515081,A/G/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,benign,G
+rs397515110,T/C,TSC2,Autism spectrum disorder,uncertain significance,not provided,likely benign,C
+rs397515156,G/C,TSC2,Autism spectrum disorder,uncertain significance,not provided,C
+rs397515191,A/G,TSC2,Autism spectrum disorder,uncertain significance,not provided,G
+rs397515209,C/G/T,TSC2,Autism spectrum disorder,uncertain significance,not provided,benign,likely benign,T
+rs397515285,C/G,TSC2,Autism spectrum disorder,uncertain significance,not provided,benign,likely benign,G
+rs757972971,G/A,LOC126862442,SLC7A5,Autism spectrum disorder,uncertain significance,A
+rs796053483,C/G/T,TSC2,Autism spectrum disorder,uncertain significance,likely benign,likely pathogenic,G
+rs1170509653,C/T,SRCAP,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1449633458,G/A/C/T,SRCAP,Autism spectrum disorder,uncertain significance,T
+rs2035877112,G/C,ZFHX3-AS1,ZFHX3,Autism spectrum disorder,likely benign,C
+rs2084961841,A/G/T,TSC2,Autism spectrum disorder,uncertain significance,likely benign,G
+rs2143738378,G/A,SLC7A5,Autism spectrum disorder,uncertain significance,A
+rs2151062416,CACA/CA,CORO1A,Autism spectrum disorder,uncertain significance,pathogenic,TG
+rs78298475,G/A/C,KRTAP1-3,Autism spectrum disorder,uncertain significance,not provided,C
+rs150461663,C/T,FASN,Autism spectrum disorder,uncertain significance,association,T
+rs374131489,G/A,TANC2,Autism spectrum disorder,uncertain significance,A
+rs775421108,G/A/T,TANC2,Autism spectrum disorder,uncertain significance,A
+rs759282824,C/G,ACADVL,DLG4,Autism spectrum disorder,uncertain significance,association,G
+rs778414080,G/A/C,TANC2,Autism spectrum disorder,likely benign,A
+rs1055081896,C/A/T,SENP3-EIF4A1,EIF4A1,Autism spectrum disorder,uncertain significance,T
+rs1419550439,G/A,TANC2,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs2045256930,G/A,TANC2,Autism spectrum disorder,likely pathogenic,pathogenic,A
+rs2048464266,C/G/T,TANC2,Autism spectrum disorder,likely pathogenic,pathogenic,T
+rs2048975206,G/A,TANC2,Autism spectrum disorder,likely benign,A
+rs2049010059,A/G,TANC2,Autism spectrum disorder,uncertain significance,G
+rs372640067,C/A/G/T,MIB1,Autism spectrum disorder,likely benign,G
+rs371396698,A/C,ASXL3,Autism spectrum disorder,likely benign,C
+rs372754806,T/A/C,SMG9,Autism spectrum disorder,association,C
+rs754558144,C/T,KMT2B,Autism spectrum disorder,uncertain significance,T
+rs1347561457,G/A,CACNA1A,Autism spectrum disorder,likely benign,A
+rs2036866760,C/G/T,CIC,Autism spectrum disorder,likely benign,T
+rs2038538013,A/G,PAFAH1B3,Autism spectrum disorder,association,G
+rs768757373,C/T,PTPRT,Autism spectrum disorder,association,T
+rs941851420,G/A,TM9SF4,Autism spectrum disorder,likely benign,A
+rs1034583315,G/A,CSNK2A1,Autism spectrum disorder,uncertain significance,likely pathogenic,A
+rs1375041987,G/A,NINL,Autism spectrum disorder,uncertain significance,A
+rs1983951845,C/T,MYT1,Autism spectrum disorder,association,T
+rs2034059953,A/T,TOP1,PLCG1-AS1,Autism spectrum disorder,association,T
+rs2011568558,C/T,ASXL1,Autism spectrum disorder,likely pathogenic,T
+rs2145362207,C/A/G/T,ASXL1,Autism spectrum disorder,likely benign,A
+rs724159948,C/A/T,DYRK1A,Autism spectrum disorder,pathogenic,T
+rs2059439923,T/G,DIP2A,Autism spectrum disorder,likely pathogenic,G
+rs113124666,C/T,TCF20,Autism spectrum disorder,likely benign,T
+rs146996627,A/G,TNRC6B,Autism spectrum disorder,association,G
+rs751064182,A/C/G,TCF20,Autism spectrum disorder,likely benign,C
+rs1569513495,C/A,SBF1,Autism spectrum disorder,likely pathogenic,A
+rs1601405064,C/A/G/T,SMARCB1,Autism spectrum disorder,uncertain significance,likely pathogenic,T
+rs376896097,C/T,HUWE1,Autism spectrum disorder,uncertain significance,benign,likely benign,T
+rs374685754,T/A/C,ACSL4,Autism spectrum disorder,uncertain significance,A
+rs775743190,C/T,ZDHHC9,Autism spectrum disorder,uncertain significance,likely benign,T
+rs1016216590,G/A,NLGN4X,Autism spectrum disorder,uncertain significance,A
+rs1365914320,C/T,ARHGEF9,Autism spectrum disorder,uncertain significance,T
+rs1922524280,G/C,PTCHD1,Autism spectrum disorder,likely pathogenic,C
+rs2034289029,C/T,TAF1,Autism spectrum disorder,uncertain significance,T
+rs2050115619,G/A,ARHGEF9,Autism spectrum disorder,uncertain significance,likely pathogenic,A
+rs2056441301,C/T,ARHGEF9,Autism spectrum disorder,uncertain significance,T
+rs2063451959,C/T,PQBP1,Autism spectrum disorder,likely pathogenic,T
+rs2147900298,A/T,NLGN3,Autism spectrum disorder,not provided,T
+rs8042374,A/C/G,ADAMTS7,CHRNA3,CHRNA5,CHRNB4,HYKK,IREB2,LOC646938,PSMA4,Autism spectrum disorder or schizophrenia,benign,A
+rs1861972,G/A/C/T,EN2,Autism susceptibility to 10,uncertain significance,A
+rs1861973,T/A/C/G,EN2,Autism susceptibility to 10,uncertain significance,C
+rs1858830,C/A/G,MET,COMETT,Autism susceptibility to 9,uncertain significance,benign,C
+rs6096168,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,T
+rs17790938,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,A
+rs34342624,C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,G
+rs76458950,C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,G
+rs78300927,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs143474358,G/A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,C
+rs144684998,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs147299402,C/A/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,likely benign,A
+rs761240,T/A/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,G
+rs1062651,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,A
+rs148502910,C/A/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,A
+rs150374762,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs150900514,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,T
+rs182284347,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,likely benign,C
+rs375998490,G/A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs376827094,G/A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs377051194,C/G/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,likely benign,T
+rs139237825,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs139951165,C/G/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,G
+rs140169338,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs142247083,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,A
+rs142988030,G/A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,benign,likely benign,A
+rs143103063,C/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,A
+rs189595164,A/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,G
+rs564373258,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,C
+rs201104498,T/A/C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,benign,likely benign,G
+rs201360495,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,T
+rs747105829,A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,likely pathogenic,C
+rs750407672,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,T
+rs587777523,TTTATTTA/TTTA,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,TAAA
+rs587777524,G/A/C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,T
+rs587777526,G/A/C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely benign,pathogenic,C
+rs745861253,A/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,G
+rs751149237,A/G/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,G
+rs756595568,C/G/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,T
+rs758610238,AAGAAG/AAG,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,CTT
+rs764614303,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,C
+rs559915015,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,benign,likely benign,C
+rs779340209,G/C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,C
+rs886041116,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely pathogenic,pathogenic,A
+rs886056775,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs771131110,TCTTCTT/TCTT/TCTTCTTCTT,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,benign,likely benign,AAG
+rs1026060253,T/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,C
+rs1057522545,C/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs1064796656,C/G/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,pathogenic,G
+rs1135401791,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,A
+rs1186714720,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,A
+rs1221864735,C/A/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely pathogenic,A
+rs1243550758,A/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,G
+rs1355291048,T/C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,C
+rs1448543362,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,T
+rs1455902794,T/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,G
+rs1555810308,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,T
+rs1555812161,C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely pathogenic,G
+rs1600956430,A/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,G
+rs1980763449,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely pathogenic,A
+rs1980835532,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely benign,C
+rs1981068436,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,A
+rs1981093578,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,C
+rs1981126911,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs1981147033,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,A
+rs1981147662,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,T
+rs1568710433,T/C/G,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,G
+rs2122743080,G/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,C
+rs2122743549,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,T
+rs2122752568,A/C,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,likely pathogenic,C
+rs2122758058,C/T,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,T
+rs2122760828,G/A,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,uncertain significance,A
+rs2122761731,CTCTCT/CTCT,ADNP,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,pathogenic,CTCT
+rs2710102,A/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,risk factor,G
+rs7794745,A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,risk factor,T
+rs61732853,C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,benign,likely benign,T
+rs77025884,C/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,benign,likely benign,G
+rs145832489,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs141064983,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs143879959,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs144003410,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs121908445,T/C,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,risk factor,C
+rs137924687,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs138257598,C/A/T,LOC126860216,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,A
+rs138661307,C/A/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs138738227,G/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs150530671,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs150918383,G/A/C,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,benign,likely benign,C
+rs189731792,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,A
+rs148453565,T/C,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,C
+rs369675346,C/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,benign,likely benign,pathogenic,T
+rs370517200,A/G,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,G
+rs371691712,G/C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs371839994,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,A
+rs372345438,C/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs367664952,C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs369254596,C/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs200823464,C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs200866893,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs377627481,C/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs545175315,G/A/C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs374739970,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,A
+rs573467341,C/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,benign,likely benign,A
+rs587780320,T/G,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,G
+rs727503878,G/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,T
+rs748508785,G/A,LOC126860216,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs752419100,A/C/G,LOC126860216,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,G
+rs753860243,A/C/G,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,G
+rs759797092,C/A/G/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,benign,A
+rs756947754,T/C,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,C
+rs756994633,C/G,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,G
+rs764412489,C/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs781338949,G/A/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs771028883,C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,T
+rs771772546,C/T,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely pathogenic,T
+rs767821521,T/C,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,likely benign,C
+rs796052382,G/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs1801102530,T/A,CNTNAP2,AUTISM SUSCEPTIBILITY TO 15,uncertain significance,A
+rs3027921,C/G/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs61748414,G/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,C
+rs61749705,G/A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,A
+rs61750240,G/A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,not provided,pathogenic,A
+rs61751362,G/A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,pathogenic,risk factor,A
+rs61751370,C/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,likely pathogenic,T
+rs61751444,G/A,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,likely pathogenic,pathogenic,A
+rs61752976,G/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,C
+rs61753973,C/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,benign,likely benign,T
+rs63485860,C/G/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,not provided,benign,likely benign,G
+rs28934906,G/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,likely pathogenic,pathogenic,A
+rs28934907,G/A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,likely pathogenic,pathogenic,A
+rs28934908,G/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,likely pathogenic,pathogenic,A
+rs28935468,G/A,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,pathogenic,A
+rs150900180,C/A,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,A
+rs183349022,C/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs187614438,A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,C
+rs187851059,C/G,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,G
+rs398123566,GCGGCGGCGGCGGCGGCGGC/GCGGCGGCGGC/GCGGCGGCGGCGGC/GCGGCGGCGGCGGCGGC/GCGGCGGCGGCGGCGGCGGCGGC/GCGGCGGCGGCGGCGGCGGCGGCGGC/GCGGCGGCGGCGGCGGCGGCGGCGGCGGC,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,benign,likely benign,GGCGGCGGCGGCGGCGGCGGCGGC
+rs267608345,C/G/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,G
+rs267608346,A/G,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,G
+rs267608352,C/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608353,C/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608354,C/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,A
+rs267608355,G/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608356,A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608357,C/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608358,C/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,T
+rs267608359,G/A,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,A
+rs267608414,C/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,not provided,T
+rs267608459,CTTACTTACTT/CTTACTT,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,likely benign,AAGT
+rs267608461,G/A/C,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,not provided,benign,likely benign,C
+rs587777421,C/A/T,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,uncertain significance,pathogenic,risk factor,A
+rs2065920670,TGGAGGTGG/GGGGGCTGGT,MECP2,AUTISM SUSCEPTIBILITY TO X-LINKED 3,likely pathogenic,GGGGGCTGGT

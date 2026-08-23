@@ -1,0 +1,37 @@
+---
+title: "BEN345 3-08 Spectral Counting Methods"
+author: "Collin McNeil"
+date: "2024-03-21"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = T)
+```
+
+# read in .tabular file from Galaxy
+```{r}
+# path fixed: originally 'tabular/Galaxy3-...' (assumed the Unit 3 project root as the
+# working directory); pointed at the data/ folder shipped alongside this script
+myDF <- read.table('data/Galaxy3-[Raw_UniProt__Protein_Groups_-_MaxQuant].tabular',
+                   sep = "\t",
+                   header = T)
+```
+
+# remove rows with contaminants and decoys
+```{r}
+myDF2 <- myDF[!grepl("CON", myDF$Protein.IDs),] # contaminants
+myDF3 <- myDF2[!grepl("REV", myDF2$Protein.IDs), c(6, 8)] # decoys
+```
+
+# make a list of top 10 proteins using 'dplyr()'
+```{r}
+topProteins <- myDF3 %>%
+    top_n(10) # get 11 proteins because there are 9 proteins with a count of 2
+```
+
+# write into a .csv
+```{r}
+write.csv(topProteins, 'topProteins.csv', row.names = F, quote = F)
+```

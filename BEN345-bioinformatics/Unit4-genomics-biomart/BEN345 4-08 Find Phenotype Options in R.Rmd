@@ -1,0 +1,39 @@
+---
+title: "BEN345 4-08 Find Phenotype Options in R"
+author: "Collin McNeil"
+date: "2024-04-29"
+output: html_document
+---
+```{r setup, include=FALSE}
+library(tidyverse, quietly = T)
+library(biomaRt, quietly = T)
+```
+
+# read in phenotype database
+```{r}
+# path fixed: pointed at the data/ folder shipped alongside this script
+allPheno <- read.csv('data/phenotype_options.csv', header = F)
+```
+
+# sample dataframe to keep 'allPheno' reference
+```{r}
+# sample dataframe
+data<- allPheno
+```
+
+# filter data with 'str_detect()'
+```{r}
+# create detection pattern for 'str_detect()' for strings that contain either the term "Autism" or "autism"
+pattern <- "(?i)\\b(autism|AUTISM)\\b"
+
+# plug detection pattern into 'str_detect()' and assign it to a dataframe
+autism_phenos <- data[str_detect(data$V1, pattern),]
+
+# print to see if number of phenotypes matches database
+autism_phenos
+```
+
+# write filtered phenotypes dataframe to a .csv file
+```{r}
+write.csv(autism_phenos, 'FilteredPhenotypes_McNeil.csv', row.names=FALSE, quote=FALSE, col.names = header)
+```

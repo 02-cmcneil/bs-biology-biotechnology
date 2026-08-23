@@ -1,0 +1,243 @@
+---
+title: "MTH138 Week 5 Practice"
+author: "Collin McNeil"
+date: "2024-02-27"
+output: html_document
+---
+```{r}
+library(tidyverse)
+```
+
+# important ideas
+
+## understanding all quantitiative and categorical summaries up to this point, as well as their strengths and weaknesses. we will start to practice using summaries to explor data sets
+### as examples, consider our 'diamon_compare' exploration from week 4, or the week 3 practice examples with 'bimodal', 'skews', and 'outliers' data sets
+### the praacticing with data section below has a nice opportunity to build this skill as well
+## knowing the components of a discrete random variable: 'space' and the probability mass function ('pmf')
+### you should know the simple coin flip random variable (often called the Bernoulli Random Variable)
+### you should know the Binimial Random Varibale
+## given an assumed probability of heads, create the appropriate Binomial Random Varibale model to compare against a data with a certain number of flips
+### be able to comput probabilities based on how many heads you observed in your data and the assumed Binomial Random Variable model
+
+# important 'recipies'
+
+## knowing how to 'filter()' a data set, and then use it moving forward
+### you can save the output of the 'filter()' pipe, or
+### you can pipe the output using '%>%' into 'ggplot()' or 'summarize()' for further analysis
+## creatine quick vectors of integers, like '0:30', to represent the space of a random variable
+## creating a data frame for a binomial random variable model. this should include two variables, 'space' and 'pmf'
+### 'space' will be a vector of integers from 0 to some final number of flips (see previous bullet point), and
+### 'pmf' will be a vector of probabilities associated to each space measurement; these come from 'dbinom()'. (read about this function by running '?dbinim' in the console)
+## given a binomial distribution as a data frame ('Xdist'), be able to compute the probabilities like P(X ≤ c), P(X ≥ c), and P(a ≤ X ≤ b) for integer values a, b, and c
+## using 'pbinom()' to compute "less-than-or-equals" probability for a binomial distribution. we will soon call these cumulative probabilities: P(X ≤ c)
+
+# practicing with data
+
+## explore the penguins data frame
+
+### install and load the 'palmerpenguins' package
+```{r}
+install.packages("palmerpenguins")
+library(palmerpenguins)
+```
+
+```{r}
+penguins
+?penguins
+```
+
+### the first thing you will notice is that there are missing values, 'NA', appearing in the data frame. here are the first six values of the 'bill_length_mm' variable:
+```{r}
+penguins$bill_length_mm %>% head()
+```
+#### the fourth measurement is missing, so it is recorded as 'NA'
+
+### many summary functions are programmed to always return 'NA' when 'NA' values are present in the data, mainly to alert the data analyst that there is missing data. for example:
+```{r}
+mean(penguins$bill_length_mm)
+```
+
+### there are two ways to skip around this. first, we can use a common argument, 'na.rm = T', inside of these commants to indicate we want to leave out 'NA' values from analysis:
+```{r}
+mean(penguins$bill_length_mm, na.rm = T)
+```
+
+### alternatively, we can 'filter()' this data frame as needed to avoid the 'NA' values. to accomplish this, i often use 'is.na()', which will return a logical vector with 'TRUE' whenever there is an 'NA' value present. below are the first size measurements from 'bill_depth_mm' followed by the output of 'is.na(penguins$bill_depth_mm)' for those six measurements
+```{r}
+penguins$bill_depth_mm
+is.na(penguins$bill_depth_mm)
+```
+
+### since we want to include the rows that *are not* 'NA' values, we would use '!' to negate the 'is.na()' logical vector, and then place this in the 'filter()' command. hopefully, the code below makes sense as returning a data frame that removes rows with 'NA' in the 'bill_depth_mm' variable:
+```{r}
+penguins %>%
+  filter(!is.na(bill_depth_mm))
+```
+
+## exercise: using an approach of your choice, create a summary table that looks at the mean, median, sd, IQR, and sample size for 'bill_length_mm' broken up by the 'species' of penguin
+```{r}
+penguins %>%
+  filter(!is.na(bill_length_mm)) %>%
+  group_by(species) %>%
+  summarize(
+    mean = mean(bill_length_mm),
+    median = median(bill_length_mm),
+    stdev = sd(bill_length_mm),
+    IQR = IQR(bill_length_mm),
+    sample_size = nrow(bill_length_mm)
+  )
+```
+
+```{r}
+penguins.filtered <- penguins %>%
+  filter(!is.na(sex))
+```
+
+
+## create an appropriate visual that allows us to compare the quantities of each 'species' of penguin, while showing information on the 'sex' of the penguins for each group
+```{r}
+ggplot(data = penguins.filtered,
+       aes(x = species,
+           fill = sex)) +
+  geom_bar()
+```
+
+### based on the plot, which species is most abundant in Antartica
+#### adelie
+### based on the plot, is there a species that seems to have more males than females, or are they all fairly balanced?
+#### they seem fairly balanced
+
+## exercise: new create a summary table that looks at the 'species' percentages for each of the 'island's. for example, the table should show (among other things) the percentage of penguins found on Biscoe island that were Adelie species
+```{r}
+penguins.filtered %>%
+  select(species, island) %>%
+  table() %>%
+  prop.table(margin = 2)
+```
+### what do you notice from this summary table?
+#### only torgersen live on adelie island, gentoo only live on biscoe island, and chinstrap only live on dream island
+
+## exercise: create a comparative boxplot that explores potential differences in 'bill_depth_mm' by the islands where the penguins were observed
+```{r}
+ggplot(data = penguins.filtered,
+       aes(x = bill_depth_mm,
+           fill = island))+
+  geom_boxplot()
+```
+### does there appear to be an island where bill depths are different from the others? if so, which one?
+#### biscoe island bill depth seems to be smaller/shallower than the other 2 islands
+### how does the previous exercise offer an explanation as to why we may see differences in 'bill_depth_mm' by island?
+#### the gentoo species makes up the majority (73%) of the species on biscoe island
+
+## exercise: based on the hunch you developed in the previous exercise, create comparative histograms of 'bill_depth_mm' by 'species' using 'facet_wrap()'. use 8 bins and set 'nrow = 3' in the facet wrap to stack the histograms on top of one another
+```{r}
+ggplot(data = penguins.filtered,
+       aes(x = bill_depth_mm,
+           fill = island))+
+  geom_histogram(bins = 8, nrow = 3, color = 'white')+
+  facet_wrap(vars(species))
+```
+### comment on the shape of the histograms
+#### adelie = normal distribution; chinstrap = uniform distribution; gentoo = positive skew
+### based on the histograms, are the bill depths consistent across species, or is there one (or more) species that appears to be different?
+#### adelie is the only species that lives on multiple islands and the biscoes have smaller/shallower bill depths
+
+## the 'group_by' function can take more than one variable and it will break the data set into the necessary groups in the other of the variables supplied. for example, using 'group_by(island, species)' would first break the data set up by 'island', and then within 'island' it would separate by 'species'. complete the code below with a 'summarize()' function that will return the means and medians for the 'bill_depth_mm' variable
+```{r}
+penguins.filtered %>% 
+    group_by(island, species) %>%
+    summarize(mean = mean(bill_depth_mm),
+              median = median(bill_depth_mm))
+```
+### in your own words, explain the information presented by this table
+#### the mean and median gentoo species is lower than the rest
+### what does this table imply about the reason behind differing bill depths on biscoe island?
+#### the gentoo species brings down the mean and median bill depths on biscoe island
+
+## exercise: lets visually explore potential bill length difference between male and female penguins. however, before making the plot, remove all 'NA' values from the 'sex' variable
+```{r}
+penguins.filtered %>%
+  filter(!is.na(sex), !is.na(bill_length_mm)) %>%
+  group_by(sex) %>%
+  summarize(mean = mean(bill_length_mm),
+            median = median(bill_length_mm),
+            stdev = sd(bill_length_mm),
+            IQR = IQR(bill_length_mm))
+```
+### did you notice a trend? are there bill length differences between the sexes?
+#### males have a slightly larger bill length than females
+
+## exercise: in our last exploration, we want to explore whether the trend from our previous exercise is still present after incorperating 'species'. we can do this visually by adding the 'fill = species' to our aesthetics of the previous plot
+```{r}
+ggplot(data = penguins.filtered2,
+       aes(x = sex,
+           fill = species))+
+  geom_histogram(color = 'white', nrow = 3)
+```
+
+# working with random variables
+
+## recall that 'coin_tests20.csv' contains some recorded flips from five different coins procured from McDaniel's myster coin collection
+
+## exercise: we only want to work with coins 1, 3, and 4. create a new data frame called 'new_coins' by selecting the appropriate variables from the full data set of coins
+```{r}
+read.csv('data/coin_tests20.csv')
+```
+```{r}
+new_coins <- coin_tests20 %>%
+  select(1, 3, 4)
+```
+
+## in the remining exercises we practice "gathering probability evidence" against a claim (we will turn the claim into a probability model)
+
+## coin 1
+
+### lets test the assumption that coin 1 has a probability of heads equal to 0.48 (not quite fair, but close). we believe this model is incorrect *and suspect the true probability of heads is smaller*. let's gather evidence against the assumption that coin 1 has a probability of heads equal to 0.48
+
+### exercise: create a data frame that holds the random variable information for the appropriate binimial random variable; call this data frame 'C1_model'.
+```{r}
+C1_model <- data.frame(
+  space = 0:20,
+  pmf = dbinom(0:20, 20, 0.48))
+```
+
+### exercise: compute the number of heads observed for coin 1
+```{r}
+sum(new_coins$coin1 == 'H')
+```
+
+### exercise: since we believe the probability of heads is smaller than 0.48, we will consider evidence against the claim the same as the probability of getting our observed count (should be 5) or less. using 'C1_model', compute the probability of flipping 5 or fewer heads
+
+```{r}
+pbinom(5, 20, 0.48)
+```
+
+#### 31%
+
+### exercise: now that we know the probability of seeing a sample like ours, do we have evidence against the claim that the probability of heads is 0.48? explain your answer
+
+#### yes, 31% is less than 48%
+
+## coin 3
+
+### let's test the assumption that coin 3 has a probability of heads equal to 0.22. we believe this model is incorrect *and suspect the true probability of heads is bigger*. let's gather evidence against the assumption that coin 3 has a probability of heads equal to 0.22.
+
+### create a data frame that holds the random variable information for the appropriate binomial random variable; call this data frame 'C3_model'
+```{r}
+C3_model <- data.frame(space = 0:20,
+                       pmf = dbinom(0:30, 30, 0.22)
+)
+```
+
+
+
+
+
+
+
+
+
+
+
+
+

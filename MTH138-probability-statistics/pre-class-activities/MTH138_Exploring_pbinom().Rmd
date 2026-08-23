@@ -1,0 +1,76 @@
+---
+title: "MTH138 Exploring pbinom()"
+author: "Collin McNeil"
+date: "2024-02-26"
+output: html_document
+---
+```{r}
+library(tidyverse)
+```
+
+# the cumulative function distribution (CDF)
+## 20 flips; probability of heads = 0.35
+```{r}
+pbinom(5, 20, 0.35)
+```
+
+## minus-one trick
+```{r}
+1 - pbinom(4, 20, 0.35)
+```
+
+## when x is a binomial random variable: big-minus-little trick
+```{r}
+pbinom(10, 20, 0.35) - pbinom(4, 20, 0.35)
+```
+
+## example: using pbinom to compute that probability
+### Notice that the probability of heads is 0.3, and we flip the coin 10 times. hence, X is a binomial random variable with parameters n=10 and p=0.3; hence,
+```{r}
+# P(X<= 8) - P(X<=3)
+pbinom(8, 10, 0.3) - pbinom(3, 10, 0.3)
+```
+
+# exercise for the pre-class activity
+## we have a coin where the probability of heads is 0.73. assuming we flip the coin 40 times, write code that computes the probabilities below and share it in Canvas:
+
+### find the probability that 30 or fewer flips are heads
+```{r}
+pbinom(30, 40, 0.73)
+```
+
+### find the probability that between 28 and 31 flips are heads (include those values)
+```{r}
+pbinom(31, 40, 0.73) - pbinom(28, 40, 0.73)
+```
+
+### find the probability that 30 or more flips are heads
+```{r}
+1 - pbinom(29, 40, 0.73)
+```
+
+### find the probability that fewer than 28 or more than 32 flips are heads
+```{r}
+pbinom(27, 40, 0.73) + (1 - pbinom(32 - 1, 40, 0.73))
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

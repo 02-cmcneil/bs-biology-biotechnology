@@ -1,0 +1,39 @@
+---
+title: "BEN345 Export Spreadsheet List of Significantly Differentially Expressed Proteins"
+author: "Collin McNeil"
+date: "2024-04-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = TRUE)
+install.packages("openxlsx")
+library(openxlsx)
+```
+
+<!-- NOTE: this script continues from "BEN345 3-17 Read tabular File From 3-13 Into R
+and Clean Data.Rmd" and expects the `mySig3` data frame to already be in your R
+session. To run this standalone, first run 3-17, or recreate it with:
+mySig3 <- read.csv('data/McNeil_significant.csv', row.names = 1) -->
+
+# make a new dataframe with 'Protein' as column, not just row names
+```{r}
+mySig4 <- data.frame(Protein=row.names(mySig3),mySig3)
+```
+
+# filter list to get significantly expressed protein in metastatic samples
+```{r}
+myMeta <- mySig4[mySig4$log2FC > 2,]
+```
+
+# filter list to get significantly expressed proteins in RDEB samples
+```{r}
+myRDEB <- mySig4[mySig4$log2FC < -2,]
+```
+
+# write to file
+```{r}
+dataset_names <- list('Metastatic' = myMeta, 'RDEB' = myRDEB)
+write.xlsx(dataset_names, file = 'McNeil_SigProt.xlsx')
+```

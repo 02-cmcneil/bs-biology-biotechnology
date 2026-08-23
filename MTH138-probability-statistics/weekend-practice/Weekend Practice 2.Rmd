@@ -1,0 +1,275 @@
+---
+title: "Week 2 Practice"
+author: "Collin McNeil"
+date: "2024-04-02"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = T)
+# NOTE (added for portability): the original file assumed 'titanic', 'titanic2',
+# and 'bps2' were already loaded in the R session from earlier class exercises.
+# Loading them explicitly here from the accompanying data/ folder so this file
+# runs standalone.
+titanic <- read.csv("data/titanic.csv")
+titanic2 <- read.csv("data/titanic2.csv")
+bps2 <- read.csv("data/bps2.csv")
+```
+
+# important ideas
+## be able to use the appropriate language to describe different types of percentages (i.e. those based on row totals, column totals, or the grand total). for example, consider the table below:
+### how would you describe the percentage given by 144/314?
+> percentage of female passengers that were 3rd class
+
+### how would you describe the percentage given by 343/487?
+> percentage of 3rd class passengers that were male
+
+### how would you describe the percentage given by 94/887?
+> percentage of the sample that were both female and 1st class
+
+### how would you describe the percentage given by 184/887?
+> percentage of the sample that were 2nd class passengers
+
+## given a table of counts, be able to correctly identify the numerator and denominator for different phrases. for example:
+### among the females, what percent were in 2nd class?
+> 76/314
+
+### what percentage of 3rd class passengers were female?
+> 114/487
+
+### what percentage of the passengers were in 1st class?
+> 216/887
+
+## describe the strengths and weaknesses of each kind of barplot (simple, side-by-side, stacked, and 100% stacked). if given a scenario, be able to decide on the most effective visual. for example:
+### suppose i want a visual that allows me to easily compare the group sizes for 1st, 2nd, and 3rd class, but also shows some information on the gender. what bar plot should i use?
+> stacked
+> pros: compare totals of variables, compare 2+ totals of each group within variables, can compare relative size/count of each group
+> cons: difficult conveying data a percentages, can only see raw numbers
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar()
+```
+## come up with your own examples for the remaining bar-plot types
+### suppose i want a visual that allows me to compare how many total passengers were in each passenger class
+> simple
+> pros: can easily compare counts within categorical data
+> cons: can't compare multiple sets of categorical data
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass))+
+    geom_bar()
+```
+
+### suppose i want a visual that allows me to easily compare the gender counts within each class
+> side-by-side
+> pros: easily visualize counts of groups within categorical data
+> cons: difficulty visualizing size differences between variables in different groups (e.g. did more males or females survive when broken up by gender and filled with survived Y/N?)
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar(position = "dodge")
+```
+
+
+### suppose i want a visual that allows me to easily compare the proportion of gender in each class
+> 100% stacked
+> pros: easily visualize rates/percentages
+> cons: can't visualize counts of categorical data (e.g. a higher percentage of females survived than males, but which gender had more survivors in total?)
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar(position = "fill")
+```
+
+# 'R' recipies
+## create a table of counts for a single categorical data frame
+```{r}
+titanic %>%
+    select(Pclass) %>%
+    table()
+```
+
+### change your table of counts to a table of percentages
+```{r}
+titanic %>%
+    select(Pclass) %>%
+    table() %>%
+    prop.table()
+```
+
+## create a table of counts for two categorical variables of a data frame
+```{r}
+titanic %>%
+    select(Gender, Survived) %>%
+    table()
+```
+
+### be able to change your table of counts to (1) row percentages, (2) column percentages, and (3) percentages out of the grand total (think 'margin = ...')
+> row percentages (margin = 1)
+
+```{r}
+titanic %>%
+    select(Gender, Survived) %>%
+    table() %>%
+    prop.table(margin = 1)
+```
+> column percentages (margin = 2)
+
+```{r}
+titanic %>%
+    select(Gender, Survived) %>%
+    table() %>%
+    prop.table(margin = 2)
+```
+
+> percentages out of the grand total (no 'margin = ...')
+
+```{r}
+titanic %>%
+    select(Gender, Survived) %>%
+    table() %>%
+    prop.table()
+```
+## generate a simple barplot using 'ggplot2' code
+```{r}
+ggplot(data = titanic,
+       aes(x = Gender))+
+    geom_bar()
+```
+
+## using 'ggplot2' code, create a side-by-side, stacked, and 100%-stacked bar-plots and visualize two categorical variables (think of the stacked barplot as the starter code, then remember the 'position = ...' modification to create the other two)
+> stacked (starter code)
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar()
+```
+> side-by-side (position = "dodge")
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar(position = "dodge")
+```
+> 100% stacked (position = "fill")
+
+```{r}
+ggplot(data = titanic,
+       aes(x = Pclass, fill = Gender))+
+    geom_bar(position = "fill")
+```
+## some quick commands to know:
+```{r}
+head(titanic) # shows the first few rows of a data frame
+```
+```{r}
+names(titanic) # shows the variable names (i.e. column names)
+```
+```{r}
+dim(titanic) # shows rows by columns (dimensions)
+nrow(titanic) # shows the number of rows
+ncol(titanic) # shows the number of columns 
+```
+```{r}
+str(titanic) # number of rows and columns, names of variables, data type, first few values of each variable
+```
+# titanic 2 data set
+## exercise: write code to create a contingency table comparing survival to the 'ThirdClass' variable. make sure 'ThirdClass' appears on the rows, and summarize the table into row percentages
+```{r}
+titanic2 %>%
+    select(ThirdClass, Survived) %>%
+    table() %>%
+    prop.table(margin = 1) %>%
+    addmargins()
+```
+> margin = 1: row %; margin = 2: column %; no margin: percent of total population
+
+### explain what the rates in this table represent
+> 24% of third class passengers survived, 76% of third class passengers died. 56% of non-third class passengers survived, 44% of non-third class passengers died. this breaks down the percent of survivors by 'ThirdClass' category
+
+## exercise: now modify the table in the previous exercise, but look at column percentages
+```{r}
+titanic2 %>%
+    select(ThirdClass, Survived) %>%
+    table() %>%
+    prop.table(margin = 2) %>%
+    addmargins()
+```
+> 32% of non-survivors weren't in third class, 68% of non-survivors were in third class. 65% of survivors weren't in third class, 35% of survivors were in third class. this breaks down the percent of third class passengers by 'Survived' category, which is the opposite of what the previous table showed
+
+## exercise: create a visual that allows us to clearly compare survival rates between those in third class and those not in third class
+```{r}
+ggplot(data = titanic2,
+       aes(x = ThirdClass, fill = Survived))+
+    geom_bar(position = "fill")
+```
+# boston police stops practice
+## exercise: run the 'str()' command on 'bps'. in your own words, summarize what 'str()' tells us about the data frame
+```{r}
+str(bps2)
+```
+> shows you the number of rows and columns, names of variables, data type, and the first few values of each variable
+
+## exercise: create a table of percentages that gives the percentage of each 'AgrGrp' that was stopped
+```{r}
+bps2 %>%
+    select(AgeGrp) %>%
+    table() %>%
+    prop.table()
+```
+
+
+## exercise: write code to create a table of counts that compare the 'AgeGrp' variable with the 'Frisk_Searched' variable. as you build your table, keep in mind we are fundamentally interested in age groups, so put these in the rows
+```{r}
+bps2 %>%
+    select(AgeGrp, Frisk_Searched) %>%
+    table()
+```
+## exercise: modify the code in the previous exercise above to answer the following: what percentage of 'Adult' stops involved a 'Frisk_Searched'?
+```{r}
+bps2 %>%
+    select(AgeGrp, Frisk_Searched) %>%
+    table() %>%
+    prop.table(margin = 1) %>%
+    addmargins()
+```
+> 36% of adults were frisk/searched
+
+## exercise: now modify, if necessary, to find: what percentage of 'Minor' stops involved a 'Frisk_Searched'?
+> don't need to modify because 'Minor' is still a row variable; 40%
+
+## exercise: now modify, if necessary, to find: what percentage of stops with a 'Frisk_Searched' involved a 'Minor'?
+```{r}
+bps2 %>%
+    select(AgeGrp, Frisk_Searched) %>%
+    table() %>%
+    prop.table(margin = 2) %>%
+    addmargins()
+```
+> need to modify the table for column percentages (margin = 2); 12% of searches involved a minor
+
+## exercise: in your own words, explain why the percentages in the last two exercises are different
+> because the first percentage was the percentage of all minors that were searched ('Yes'), whereas the second percentage found the percentage of 'Minors' that made up all of the searches ('Yes')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

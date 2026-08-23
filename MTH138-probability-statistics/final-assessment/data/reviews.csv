@@ -1,0 +1,635 @@
+"country","variety","oak","smoke","color","points","price"
+"Chile","Merlot","oak","none","red",86,12
+"Germany","Riesling","none","none","white",91,20
+"US","Chardonnay","oak","none","white",88,23
+"US","Pinot Noir","none","none","red",89,40
+"France","Pinot Noir","none","none","red",88,33
+"US","Chardonnay","oak","none","white",85,15
+"US","Syrah","none","none","red",86,24
+"Chile","Cabernet Sauvignon","oak","none","red",86,18
+"US","Pinot Noir","none","none","red",86,28
+"US","Riesling","none","none","white",85,12
+"US","Pinot Noir","oak","none","red",87,20
+"US","Cabernet Sauvignon","oak","none","red",88,25
+"Chile","Syrah","none","none","red",89,22
+"Argentina","Cabernet Sauvignon","none","none","red",88,10
+"Austria","Pinot Noir","none","none","red",91,NA
+"Chile","Malbec","none","none","red",86,20
+"US","Malbec","oak","smoke","red",84,42
+"France","Riesling","none","none","white",84,27
+"Chile","Malbec","none","none","red",87,12
+"US","Chardonnay","oak","none","white",86,55
+"France","Sauvignon Blanc","none","none","white",88,26
+"US","Merlot","none","none","red",91,25
+"US","Chardonnay","oak","none","white",90,30
+"France","Pinot Noir","none","none","red",84,19
+"New Zealand","Pinot Noir","oak","none","red",86,22
+"US","Cabernet Sauvignon","none","none","red",92,45
+"US","Cabernet Sauvignon","none","none","red",83,20
+"US","Chardonnay","oak","none","white",81,16
+"Argentina","Syrah","none","none","red",86,11
+"US","Cabernet Sauvignon","oak","smoke","red",91,46
+"Argentina","Malbec","none","none","red",87,15
+"Chile","Syrah","none","none","red",90,18
+"US","Sauvignon Blanc","none","none","white",85,33
+"US","Riesling","none","none","white",89,17
+"France","Sauvignon Blanc","none","none","white",91,25
+"US","Cabernet Sauvignon","none","none","red",91,48
+"US","Cabernet Sauvignon","none","none","red",86,18
+"Portugal","Cabernet Sauvignon","none","none","red",89,10
+"US","Cabernet Sauvignon","oak","none","red",90,65
+"France","Chardonnay","none","none","white",92,70
+"US","Merlot","oak","smoke","red",86,20
+"France","Chardonnay","none","none","white",85,NA
+"Argentina","Malbec","none","none","red",86,13
+"US","Merlot","none","none","red",89,25
+"US","Cabernet Sauvignon","oak","none","red",95,85
+"US","Pinot Noir","none","none","red",90,42
+"US","Merlot","none","smoke","red",92,25
+"US","Pinot Noir","none","none","red",93,55
+"US","Pinot Noir","none","none","red",91,54
+"US","Cabernet Sauvignon","oak","none","red",92,140
+"US","Syrah","none","none","red",95,35
+"US","Chardonnay","none","none","white",84,13
+"US","Pinot Noir","none","none","red",91,35
+"US","Syrah","none","smoke","red",90,30
+"France","Chardonnay","none","none","white",88,40
+"Australia","Cabernet Sauvignon","none","none","red",90,60
+"US","Chardonnay","oak","none","white",90,36
+"US","Riesling","none","none","white",86,20
+"Chile","Chardonnay","none","none","white",85,17
+"Italy","Chardonnay","none","none","white",83,19
+"US","Cabernet Sauvignon","none","none","red",90,40
+"New Zealand","Sauvignon Blanc","none","none","white",86,NA
+"US","Cabernet Sauvignon","none","none","red",87,20
+"France","Chardonnay","none","none","white",90,46
+"US","Merlot","none","smoke","red",87,22
+"France","Riesling","none","none","white",83,13
+"US","Chardonnay","none","none","white",84,25
+"US","Merlot","oak","none","red",84,17
+"France","Chardonnay","none","none","white",88,NA
+"US","Chardonnay","none","none","white",86,15
+"US","Cabernet Sauvignon","oak","none","red",93,95
+"US","Cabernet Sauvignon","oak","none","red",90,40
+"US","Pinot Noir","oak","none","red",97,60
+"US","Pinot Noir","oak","none","red",86,30
+"US","Chardonnay","oak","none","white",85,40
+"New Zealand","Chardonnay","none","smoke","white",92,45
+"US","Pinot Noir","none","none","red",88,23
+"New Zealand","Sauvignon Blanc","none","none","white",90,26
+"US","Cabernet Sauvignon","none","none","red",92,40
+"New Zealand","Pinot Noir","none","none","red",90,22
+"US","Cabernet Sauvignon","none","none","red",93,46
+"US","Merlot","none","none","red",88,25
+"Chile","Chardonnay","none","none","white",88,12
+"Australia","Chardonnay","none","none","white",90,15
+"Australia","Riesling","none","none","white",84,18
+"US","Cabernet Sauvignon","oak","smoke","red",88,16
+"US","Cabernet Sauvignon","none","none","red",92,60
+"France","Syrah","none","none","red",93,122
+"Australia","Cabernet Sauvignon","none","none","red",87,13
+"US","Cabernet Sauvignon","none","none","red",92,75
+"US","Chardonnay","oak","none","white",85,18
+"France","Pinot Noir","none","smoke","red",90,65
+"Argentina","Malbec","none","none","red",81,9
+"France","Riesling","none","none","white",82,22
+"US","Cabernet Sauvignon","none","none","red",88,38
+"Chile","Chardonnay","none","none","white",87,11
+"US","Pinot Noir","none","none","red",91,30
+"Chile","Merlot","none","none","red",84,9
+"Italy","Syrah","none","none","red",91,48
+"France","Chardonnay","none","none","white",92,68
+"US","Cabernet Sauvignon","none","none","red",87,15
+"Chile","Syrah","none","none","red",91,19
+"US","Pinot Noir","none","none","red",92,35
+"Germany","Riesling","none","smoke","white",87,26
+"US","Sauvignon Blanc","none","none","white",84,15
+"US","Chardonnay","none","none","white",87,15
+"France","Chardonnay","none","none","white",90,141
+"US","Chardonnay","oak","none","white",84,11
+"France","Chardonnay","none","none","white",85,13
+"France","Chardonnay","oak","none","white",86,NA
+"US","Sauvignon Blanc","none","none","white",88,13
+"South Africa","Merlot","none","none","red",90,33
+"Argentina","Cabernet Sauvignon","none","none","red",85,13
+"US","Cabernet Sauvignon","none","none","red",88,65
+"Australia","Cabernet Sauvignon","oak","none","red",92,79
+"US","Syrah","oak","none","red",92,85
+"Argentina","Merlot","none","none","red",88,12
+"US","Chardonnay","oak","none","white",92,30
+"Chile","Sauvignon Blanc","none","none","white",87,14
+"US","Riesling","none","none","white",87,20
+"Chile","Chardonnay","none","none","white",89,25
+"Italy","Chardonnay","none","none","white",91,82
+"US","Chardonnay","none","none","white",85,20
+"US","Chardonnay","none","none","white",92,45
+"US","Sauvignon Blanc","none","none","white",87,12
+"US","Cabernet Sauvignon","none","none","red",93,60
+"US","Chardonnay","oak","none","white",85,17
+"France","Chardonnay","none","none","white",90,85
+"US","Malbec","none","none","red",85,15
+"Chile","Syrah","none","none","red",90,24
+"US","Merlot","oak","smoke","red",93,35
+"US","Syrah","oak","none","red",86,28
+"US","Chardonnay","none","none","white",85,30
+"US","Cabernet Sauvignon","none","smoke","red",93,62
+"US","Syrah","none","none","red",86,45
+"US","Pinot Noir","none","none","red",91,48
+"US","Syrah","none","none","red",87,32
+"US","Pinot Noir","none","none","red",89,50
+"Chile","Sauvignon Blanc","none","none","white",84,12
+"US","Sauvignon Blanc","none","none","white",92,18
+"France","Chardonnay","none","none","white",87,19
+"US","Cabernet Sauvignon","none","none","red",89,38
+"France","Malbec","none","none","red",85,17
+"Germany","Riesling","none","none","white",84,15
+"US","Merlot","none","none","red",86,22
+"Australia","Chardonnay","none","smoke","white",91,66
+"US","Merlot","oak","none","red",86,31
+"France","Pinot Noir","none","none","red",88,NA
+"Argentina","Syrah","none","none","red",86,10
+"France","Chardonnay","none","none","white",88,NA
+"US","Cabernet Sauvignon","oak","none","red",90,15
+"US","Cabernet Sauvignon","none","none","red",89,30
+"US","Sauvignon Blanc","none","none","white",89,20
+"US","Malbec","none","smoke","red",90,32
+"Italy","Pinot Grigio","none","none","white",86,20
+"US","Syrah","none","none","red",85,30
+"US","Syrah","none","none","red",87,45
+"US","Pinot Noir","none","none","red",83,35
+"Australia","Riesling","none","none","white",87,18
+"Germany","Riesling","none","none","white",89,65
+"France","Chardonnay","none","none","white",89,15
+"US","Pinot Noir","none","none","red",85,32
+"US","Cabernet Sauvignon","oak","none","red",94,70
+"US","Merlot","none","none","red",86,24
+"Italy","Pinot Grigio","none","none","white",87,19
+"New Zealand","Pinot Noir","oak","none","red",85,36
+"Argentina","Chardonnay","none","none","white",87,12
+"France","Pinot Noir","none","none","red",87,24
+"US","Cabernet Sauvignon","oak","none","red",88,20
+"US","Chardonnay","oak","none","white",86,20
+"France","Chardonnay","none","none","white",92,NA
+"France","Sauvignon Blanc","none","none","white",91,22
+"US","Chardonnay","oak","smoke","white",84,38
+"Argentina","Cabernet Sauvignon","none","smoke","red",85,18
+"US","Sauvignon Blanc","none","none","white",84,20
+"US","Merlot","none","none","red",86,25
+"Argentina","Sauvignon Blanc","none","none","white",84,18
+"US","Chardonnay","oak","none","white",86,50
+"US","Merlot","none","none","red",81,24
+"US","Sauvignon Blanc","none","none","white",91,28
+"France","Sauvignon Blanc","none","none","white",93,18
+"US","Chardonnay","none","none","white",85,15
+"US","Pinot Noir","oak","none","red",91,40
+"US","Pinot Noir","none","none","red",85,58
+"Chile","Cabernet Sauvignon","oak","none","red",88,95
+"South Africa","Chardonnay","oak","none","white",86,17
+"Germany","Riesling","none","none","white",91,23
+"US","Chardonnay","none","none","white",88,18
+"Slovenia","Sauvignon Blanc","none","none","white",88,22
+"US","Cabernet Sauvignon","none","none","red",82,24
+"US","Pinot Noir","none","none","red",87,13
+"Israel","Cabernet Sauvignon","none","none","red",89,65
+"US","Pinot Noir","none","none","red",90,40
+"Italy","Sauvignon Blanc","none","none","white",88,17
+"US","Sauvignon Blanc","none","none","white",88,25
+"US","Chardonnay","none","none","white",86,24
+"US","Merlot","none","none","red",85,17
+"New Zealand","Sauvignon Blanc","none","none","white",87,13
+"US","Sauvignon Blanc","none","none","white",87,10
+"US","Pinot Noir","none","none","red",91,36
+"US","Riesling","none","none","white",87,10
+"France","Chardonnay","none","none","white",91,54
+"Australia","Chardonnay","none","none","white",86,7
+"US","Cabernet Sauvignon","oak","none","red",88,25
+"US","Pinot Noir","none","none","red",94,60
+"US","Sauvignon Blanc","none","none","white",88,15
+"US","Chardonnay","oak","none","white",83,18
+"Chile","Chardonnay","none","none","white",86,14
+"US","Cabernet Sauvignon","none","none","red",91,25
+"US","Chardonnay","none","none","white",85,14
+"US","Cabernet Sauvignon","none","none","red",92,36
+"US","Sauvignon Blanc","none","none","white",86,16
+"US","Merlot","none","none","red",84,11
+"US","Chardonnay","oak","none","white",85,17
+"US","Pinot Noir","none","none","red",86,30
+"New Zealand","Sauvignon Blanc","none","none","white",90,24
+"France","Malbec","none","none","red",92,55
+"France","Chardonnay","none","none","white",91,NA
+"US","Syrah","none","none","red",91,38
+"Argentina","Malbec","none","none","red",89,20
+"France","Chardonnay","none","none","white",89,22
+"US","Cabernet Sauvignon","oak","none","red",94,64
+"US","Syrah","none","none","red",83,16
+"New Zealand","Pinot Noir","none","none","red",89,25
+"US","Cabernet Sauvignon","oak","none","red",92,70
+"US","Chardonnay","none","none","white",85,10
+"US","Pinot Noir","none","none","red",90,40
+"US","Pinot Noir","none","none","red",95,62
+"Germany","Riesling","none","none","white",89,24
+"US","Sauvignon Blanc","oak","none","white",93,17
+"US","Syrah","none","none","red",89,38
+"US","Chardonnay","oak","none","white",84,10
+"US","Cabernet Sauvignon","none","none","red",88,52
+"US","Sauvignon Blanc","none","none","white",86,18
+"Germany","Riesling","none","none","white",90,33
+"US","Chardonnay","none","none","white",88,45
+"Argentina","Chardonnay","none","none","white",84,10
+"Argentina","Pinot Grigio","none","none","white",85,9
+"US","Pinot Noir","none","none","red",89,30
+"France","Chardonnay","none","none","white",93,150
+"France","Pinot Noir","none","smoke","red",88,39
+"Italy","Chardonnay","none","none","white",90,40
+"US","Pinot Grigio","none","none","white",90,26
+"Argentina","Chardonnay","none","none","white",84,7
+"US","Pinot Noir","none","none","red",89,32
+"US","Pinot Noir","none","smoke","red",90,55
+"France","Pinot Noir","none","none","red",89,50
+"US","Cabernet Sauvignon","none","none","red",86,10
+"Chile","Malbec","none","none","red",90,19
+"Portugal","Merlot","none","smoke","red",85,NA
+"US","Merlot","oak","none","red",91,40
+"US","Chardonnay","oak","smoke","white",91,29
+"Chile","Syrah","oak","smoke","red",88,19
+"US","Pinot Noir","oak","smoke","red",91,65
+"Argentina","Malbec","none","none","red",86,10
+"Australia","Chardonnay","none","none","white",83,9
+"US","Pinot Noir","none","smoke","red",90,40
+"France","Sauvignon Blanc","none","none","white",91,33
+"US","Pinot Noir","none","none","red",92,54
+"US","Merlot","none","none","red",87,9
+"Italy","Pinot Grigio","none","none","white",85,12
+"Italy","Merlot","none","none","red",92,65
+"New Zealand","Sauvignon Blanc","none","none","white",86,17
+"US","Chardonnay","none","none","white",87,12
+"US","Pinot Noir","none","none","red",88,38
+"France","Pinot Noir","none","none","red",86,41
+"US","Chardonnay","none","none","white",87,9
+"US","Cabernet Sauvignon","none","none","red",86,30
+"US","Pinot Grigio","none","none","white",90,21
+"Australia","Cabernet Sauvignon","none","none","red",97,225
+"US","Chardonnay","none","none","white",92,38
+"US","Pinot Noir","none","none","red",86,26
+"France","Chardonnay","none","none","white",91,64
+"US","Pinot Noir","none","none","red",93,70
+"France","Riesling","none","none","white",92,57
+"US","Riesling","none","none","white",87,13
+"New Zealand","Sauvignon Blanc","none","none","white",84,22
+"US","Pinot Noir","none","none","red",91,32
+"US","Syrah","none","none","red",86,20
+"Argentina","Malbec","none","none","red",87,8
+"Chile","Cabernet Sauvignon","none","none","red",89,39
+"US","Riesling","none","none","white",95,20
+"US","Chardonnay","oak","none","white",93,50
+"US","Riesling","none","none","white",86,20
+"US","Riesling","none","none","white",87,27
+"US","Cabernet Sauvignon","none","none","red",92,55
+"Germany","Riesling","none","none","white",91,58
+"Chile","Syrah","none","none","red",91,20
+"US","Cabernet Sauvignon","none","none","red",90,18
+"US","Chardonnay","none","none","white",90,30
+"New Zealand","Chardonnay","none","none","white",90,24
+"US","Cabernet Sauvignon","oak","smoke","red",87,50
+"US","Pinot Noir","none","none","red",93,55
+"US","Merlot","none","none","red",85,11
+"Argentina","Malbec","none","none","red",86,10
+"Australia","Chardonnay","none","none","white",85,25
+"Chile","Chardonnay","none","none","white",87,10
+"France","Syrah","none","none","red",92,64
+"US","Cabernet Sauvignon","none","none","red",82,10
+"US","Pinot Noir","none","none","red",92,65
+"US","Syrah","none","none","red",87,80
+"Italy","Syrah","none","none","red",85,16
+"US","Chardonnay","none","none","white",87,45
+"US","Sauvignon Blanc","none","none","white",84,13
+"South Africa","Cabernet Sauvignon","oak","none","red",92,65
+"US","Chardonnay","oak","none","white",90,55
+"France","Chardonnay","none","none","white",88,50
+"US","Syrah","oak","none","red",89,38
+"US","Merlot","none","none","red",82,32
+"New Zealand","Sauvignon Blanc","none","smoke","white",89,20
+"Spain","Syrah","none","none","red",90,39
+"US","Cabernet Sauvignon","none","none","red",86,15
+"US","Pinot Noir","none","smoke","red",93,55
+"Italy","Pinot Grigio","none","none","white",88,23
+"US","Cabernet Sauvignon","none","none","red",83,10
+"US","Cabernet Sauvignon","none","none","red",86,100
+"New Zealand","Sauvignon Blanc","none","none","white",92,26
+"US","Pinot Noir","none","none","red",82,14
+"US","Chardonnay","none","none","white",87,30
+"US","Pinot Noir","oak","none","red",84,12
+"New Zealand","Sauvignon Blanc","none","none","white",91,20
+"US","Cabernet Sauvignon","oak","none","red",85,14
+"US","Chardonnay","none","none","white",82,25
+"US","Syrah","none","none","red",86,45
+"France","Pinot Noir","none","none","red",92,130
+"Argentina","Malbec","none","none","red",90,20
+"US","Chardonnay","none","smoke","white",94,65
+"US","Merlot","none","none","red",85,15
+"US","Chardonnay","oak","none","white",93,55
+"Germany","Riesling","none","none","white",88,20
+"US","Cabernet Sauvignon","oak","none","red",85,10
+"US","Syrah","oak","smoke","red",93,36
+"US","Cabernet Sauvignon","oak","none","red",91,80
+"US","Merlot","none","none","red",82,22
+"South Africa","Sauvignon Blanc","none","none","white",87,18
+"US","Syrah","none","none","red",91,35
+"US","Chardonnay","oak","smoke","white",86,40
+"France","Chardonnay","none","none","white",85,11
+"US","Chardonnay","oak","none","white",87,17
+"US","Pinot Grigio","none","none","white",84,10
+"Argentina","Malbec","none","none","red",90,17
+"US","Cabernet Sauvignon","oak","none","red",91,80
+"US","Chardonnay","none","none","white",88,25
+"US","Chardonnay","none","none","white",88,20
+"US","Chardonnay","none","none","white",89,25
+"US","Pinot Noir","none","none","red",93,50
+"Chile","Cabernet Sauvignon","oak","none","red",84,11
+"US","Pinot Noir","oak","none","red",88,50
+"France","Sauvignon Blanc","none","none","white",93,110
+"US","Sauvignon Blanc","none","none","white",85,15
+"US","Sauvignon Blanc","oak","none","white",93,40
+"US","Riesling","none","none","white",89,17
+"US","Sauvignon Blanc","none","none","white",93,24
+"Germany","Riesling","none","none","white",87,12
+"US","Cabernet Sauvignon","none","smoke","red",92,86
+"France","Chardonnay","none","none","white",84,29
+"Chile","Syrah","none","none","red",87,12
+"US","Cabernet Sauvignon","none","none","red",87,100
+"Chile","Syrah","none","smoke","red",90,20
+"Italy","Syrah","none","smoke","red",91,40
+"US","Chardonnay","oak","none","white",83,11
+"US","Pinot Noir","none","none","red",82,20
+"US","Merlot","none","none","red",84,10
+"Italy","Cabernet Sauvignon","none","smoke","red",91,60
+"US","Sauvignon Blanc","oak","none","white",88,16
+"US","Pinot Noir","none","none","red",87,49
+"US","Cabernet Sauvignon","none","smoke","red",84,12
+"US","Syrah","oak","none","red",84,20
+"US","Syrah","none","none","red",83,38
+"France","Chardonnay","none","none","white",89,NA
+"Germany","Riesling","none","none","white",91,44
+"Italy","Pinot Grigio","none","none","white",88,25
+"France","Pinot Noir","none","none","red",89,NA
+"US","Chardonnay","none","none","white",83,12
+"US","Syrah","oak","none","red",90,65
+"France","Chardonnay","none","none","white",89,80
+"US","Pinot Noir","oak","smoke","red",92,48
+"Australia","Cabernet Sauvignon","oak","none","red",91,70
+"Italy","Merlot","none","none","red",99,250
+"US","Chardonnay","oak","smoke","white",93,39
+"US","Pinot Noir","oak","none","red",86,39
+"Argentina","Chardonnay","none","none","white",84,6
+"US","Chardonnay","none","none","white",85,13
+"US","Cabernet Sauvignon","oak","none","red",92,125
+"Chile","Merlot","none","none","red",85,11
+"US","Merlot","none","none","red",90,25
+"US","Syrah","none","none","red",91,48
+"US","Pinot Noir","none","none","red",87,30
+"US","Cabernet Sauvignon","none","none","red",89,25
+"US","Cabernet Sauvignon","none","none","red",85,18
+"US","Pinot Noir","none","none","red",88,45
+"US","Chardonnay","none","none","white",87,45
+"US","Chardonnay","oak","none","white",90,25
+"US","Chardonnay","oak","none","white",85,17
+"US","Syrah","none","none","red",82,26
+"US","Cabernet Sauvignon","none","none","red",87,40
+"US","Syrah","oak","none","red",90,45
+"US","Pinot Noir","oak","none","red",90,28
+"Chile","Cabernet Sauvignon","none","none","red",85,10
+"US","Cabernet Sauvignon","oak","smoke","red",95,105
+"US","Cabernet Sauvignon","oak","none","red",88,75
+"Austria","Riesling","none","none","white",90,46
+"Argentina","Malbec","none","smoke","red",91,76
+"Argentina","Cabernet Sauvignon","none","none","red",83,12
+"US","Pinot Noir","none","none","red",87,32
+"US","Cabernet Sauvignon","none","none","red",93,90
+"US","Cabernet Sauvignon","oak","smoke","red",94,80
+"US","Cabernet Sauvignon","none","none","red",82,10
+"US","Pinot Noir","none","none","red",90,40
+"Chile","Cabernet Sauvignon","none","none","red",87,24
+"France","Pinot Noir","none","none","red",83,10
+"US","Pinot Noir","none","none","red",88,65
+"South Africa","Sauvignon Blanc","none","none","white",86,14
+"France","Syrah","none","none","red",82,10
+"France","Chardonnay","none","none","white",89,57
+"US","Cabernet Sauvignon","none","smoke","red",93,60
+"Australia","Cabernet Sauvignon","none","none","red",86,20
+"New Zealand","Merlot","oak","none","red",87,16
+"US","Pinot Noir","none","none","red",86,30
+"New Zealand","Pinot Noir","none","none","red",89,46
+"New Zealand","Pinot Noir","none","none","red",85,NA
+"US","Cabernet Sauvignon","oak","none","red",88,45
+"Italy","Merlot","none","none","red",84,8
+"US","Pinot Noir","oak","none","red",90,42
+"Greece","Cabernet Sauvignon","none","none","red",87,18
+"US","Pinot Noir","none","none","red",87,34
+"Austria","Riesling","none","none","white",92,36
+"France","Pinot Noir","none","none","red",90,57
+"Argentina","Malbec","none","none","red",92,55
+"US","Pinot Noir","none","none","red",93,47
+"Italy","Cabernet Sauvignon","oak","none","red",89,32
+"US","Pinot Noir","none","none","red",85,43
+"US","Merlot","oak","none","red",86,26
+"US","Chardonnay","none","none","white",88,24
+"US","Cabernet Sauvignon","none","none","red",88,32
+"US","Cabernet Sauvignon","oak","none","red",86,11
+"US","Riesling","none","none","white",90,34
+"US","Cabernet Sauvignon","oak","none","red",91,60
+"US","Pinot Noir","none","none","red",84,15
+"France","Riesling","none","none","white",88,45
+"US","Chardonnay","none","none","white",89,20
+"France","Chardonnay","none","none","white",89,80
+"US","Chardonnay","none","none","white",89,13
+"US","Pinot Noir","none","none","red",84,24
+"US","Chardonnay","none","none","white",90,23
+"US","Chardonnay","none","none","white",87,30
+"US","Chardonnay","none","none","white",84,16
+"Chile","Cabernet Sauvignon","none","none","red",87,9
+"US","Chardonnay","oak","smoke","white",87,22
+"US","Chardonnay","none","none","white",84,16
+"US","Pinot Noir","none","none","red",87,40
+"US","Chardonnay","none","smoke","white",86,12
+"US","Chardonnay","none","none","white",93,38
+"US","Cabernet Sauvignon","none","none","red",92,42
+"France","Chardonnay","none","none","white",94,175
+"US","Pinot Noir","none","none","red",93,55
+"France","Malbec","none","none","red",89,17
+"US","Pinot Noir","none","none","red",88,47
+"Australia","Cabernet Sauvignon","none","none","red",89,16
+"US","Syrah","none","none","red",85,20
+"US","Pinot Noir","oak","none","red",89,35
+"New Zealand","Sauvignon Blanc","none","none","white",89,22
+"US","Pinot Noir","none","none","red",84,13
+"Austria","Riesling","none","none","white",90,NA
+"US","Cabernet Sauvignon","none","none","red",91,42
+"Chile","Pinot Noir","oak","none","red",87,40
+"France","Chardonnay","none","none","white",88,37
+"US","Chardonnay","oak","none","white",87,13
+"New Zealand","Sauvignon Blanc","none","none","white",86,16
+"New Zealand","Chardonnay","oak","smoke","white",92,22
+"Germany","Riesling","none","none","white",93,236
+"US","Chardonnay","none","none","white",93,65
+"Argentina","Cabernet Sauvignon","none","none","red",87,12
+"US","Pinot Noir","oak","none","red",84,48
+"US","Chardonnay","oak","smoke","white",85,25
+"New Zealand","Sauvignon Blanc","none","none","white",88,19
+"US","Pinot Noir","none","none","red",91,32
+"US","Chardonnay","oak","none","white",83,16
+"US","Syrah","oak","none","red",85,26
+"US","Chardonnay","none","none","white",85,9
+"US","Pinot Noir","none","none","red",89,50
+"Chile","Cabernet Sauvignon","none","smoke","red",91,38
+"US","Cabernet Sauvignon","none","none","red",91,27
+"US","Pinot Noir","none","smoke","red",89,72
+"US","Pinot Noir","none","none","red",87,55
+"US","Chardonnay","none","none","white",90,18
+"France","Syrah","none","none","red",94,145
+"US","Pinot Noir","none","none","red",87,36
+"Argentina","Malbec","none","none","red",88,20
+"Argentina","Sauvignon Blanc","none","none","white",83,15
+"US","Pinot Noir","none","none","red",83,22
+"Germany","Riesling","none","none","white",89,23
+"Australia","Cabernet Sauvignon","none","none","red",88,16
+"US","Cabernet Sauvignon","none","none","red",84,24
+"Australia","Chardonnay","none","none","white",88,30
+"US","Chardonnay","none","none","white",84,20
+"Greece","Sauvignon Blanc","oak","none","white",87,18
+"Austria","Riesling","none","none","white",91,30
+"France","Riesling","none","none","white",85,14
+"US","Chardonnay","none","none","white",90,35
+"US","Pinot Noir","oak","none","red",90,40
+"US","Merlot","none","none","red",80,18
+"US","Riesling","none","none","white",94,30
+"US","Cabernet Sauvignon","none","none","red",85,55
+"US","Pinot Noir","none","none","red",93,49
+"Austria","Sauvignon Blanc","none","none","white",90,NA
+"France","Chardonnay","none","none","white",94,102
+"France","Chardonnay","none","none","white",86,11
+"France","Riesling","none","none","white",92,35
+"US","Pinot Noir","oak","none","red",86,24
+"US","Cabernet Sauvignon","none","none","red",82,11
+"Argentina","Malbec","none","smoke","red",87,15
+"US","Pinot Noir","none","none","red",87,30
+"US","Pinot Noir","none","smoke","red",87,50
+"US","Cabernet Sauvignon","oak","smoke","red",94,60
+"US","Pinot Noir","none","none","red",87,20
+"US","Pinot Noir","none","none","red",87,65
+"US","Pinot Grigio","none","none","white",85,16
+"US","Cabernet Sauvignon","none","none","red",85,20
+"Australia","Chardonnay","none","none","white",85,21
+"Argentina","Cabernet Sauvignon","none","none","red",84,9
+"Spain","Chardonnay","oak","none","white",83,9
+"US","Cabernet Sauvignon","oak","none","red",93,199
+"US","Syrah","none","none","red",91,25
+"US","Riesling","none","none","white",87,22
+"Argentina","Malbec","oak","none","red",86,15
+"Chile","Sauvignon Blanc","none","none","white",86,13
+"France","Chardonnay","none","none","white",85,NA
+"New Zealand","Pinot Noir","oak","none","red",86,23
+"Australia","Pinot Noir","none","smoke","red",84,30
+"Austria","Riesling","none","none","white",95,48
+"US","Pinot Noir","none","none","red",83,28
+"France","Merlot","none","none","red",83,8
+"US","Cabernet Sauvignon","none","none","red",91,28
+"Australia","Cabernet Sauvignon","none","none","red",95,84
+"US","Merlot","oak","none","red",87,32
+"Argentina","Cabernet Sauvignon","none","none","red",82,8
+"Argentina","Cabernet Sauvignon","none","none","red",88,10
+"Austria","Riesling","none","none","white",88,24
+"US","Pinot Noir","none","none","red",83,20
+"US","Cabernet Sauvignon","none","none","red",85,26
+"US","Merlot","none","none","red",91,55
+"US","Pinot Noir","none","none","red",83,28
+"Chile","Cabernet Sauvignon","none","none","red",87,8
+"Argentina","Chardonnay","oak","none","white",87,11
+"US","Pinot Noir","oak","none","red",88,38
+"US","Merlot","none","none","red",85,20
+"US","Pinot Noir","none","none","red",91,24
+"Chile","Cabernet Sauvignon","none","none","red",88,18
+"France","Pinot Noir","none","none","red",90,73
+"US","Merlot","none","none","red",84,20
+"Chile","Chardonnay","oak","smoke","white",86,13
+"US","Pinot Noir","oak","none","red",92,54
+"US","Pinot Noir","none","none","red",87,30
+"US","Cabernet Sauvignon","none","none","red",87,20
+"US","Merlot","none","none","red",84,14
+"US","Cabernet Sauvignon","none","none","red",82,18
+"US","Cabernet Sauvignon","none","none","red",87,11
+"France","Pinot Noir","none","none","red",88,38
+"US","Syrah","none","none","red",87,38
+"US","Pinot Grigio","none","none","white",82,18
+"Argentina","Malbec","none","none","red",87,11
+"France","Malbec","none","none","red",90,44
+"US","Syrah","none","none","red",85,20
+"Italy","Chardonnay","none","none","white",85,11
+"US","Cabernet Sauvignon","none","none","red",89,65
+"US","Sauvignon Blanc","none","none","white",86,16
+"US","Cabernet Sauvignon","oak","smoke","red",86,32
+"US","Chardonnay","none","none","white",90,18
+"France","Merlot","none","none","red",86,36
+"France","Chardonnay","none","none","white",84,12
+"Chile","Sauvignon Blanc","none","none","white",89,13
+"New Zealand","Sauvignon Blanc","none","none","white",90,16
+"Argentina","Malbec","none","none","red",89,18
+"Argentina","Malbec","none","none","red",83,15
+"France","Pinot Noir","none","smoke","red",91,47
+"US","Cabernet Sauvignon","none","none","red",86,18
+"Chile","Chardonnay","oak","none","white",85,13
+"France","Chardonnay","none","none","white",85,13
+"US","Pinot Noir","none","none","red",92,50
+"Argentina","Malbec","oak","none","red",88,15
+"France","Pinot Noir","none","none","red",91,NA
+"New Zealand","Sauvignon Blanc","none","none","white",92,27
+"US","Chardonnay","oak","none","white",89,18
+"US","Chardonnay","none","none","white",90,48
+"US","Syrah","none","none","red",86,25
+"Germany","Riesling","none","smoke","white",87,19
+"US","Chardonnay","none","none","white",92,23
+"France","Pinot Noir","none","none","red",88,50
+"US","Chardonnay","none","none","white",87,28
+"Italy","Pinot Grigio","none","none","white",83,8
+"US","Chardonnay","none","none","white",93,34
+"South Africa","Chardonnay","none","none","white",89,15
+"US","Syrah","none","none","red",82,32
+"France","Pinot Noir","none","none","red",93,230
+"Greece","Chardonnay","oak","none","white",85,16
+"New Zealand","Pinot Noir","none","none","red",91,55
+"US","Sauvignon Blanc","none","none","white",85,25
+"US","Pinot Noir","none","none","red",90,45
+"New Zealand","Syrah","oak","smoke","red",87,NA
+"France","Malbec","none","none","red",86,13
+"US","Pinot Noir","none","none","red",85,14
+"France","Pinot Noir","none","none","red",90,66
+"France","Chardonnay","none","none","white",91,NA
+"US","Pinot Noir","none","none","red",84,13
+"Chile","Chardonnay","none","none","white",89,24
+"Israel","Cabernet Sauvignon","none","none","red",86,47
+"New Zealand","Riesling","none","none","white",91,21
+"US","Pinot Noir","none","none","red",94,48
+"New Zealand","Merlot","none","none","red",88,20
+"US","Chardonnay","none","none","white",89,35
+"New Zealand","Sauvignon Blanc","none","smoke","white",88,17
+"Germany","Riesling","none","none","white",91,33
+"Chile","Pinot Noir","none","none","red",83,10
+"New Zealand","Sauvignon Blanc","none","none","white",90,25
+"US","Pinot Noir","none","none","red",88,29
+"France","Chardonnay","none","none","white",92,70
+"US","Riesling","none","none","white",88,24
+"US","Pinot Noir","none","none","red",88,18
+"New Zealand","Chardonnay","none","none","white",92,33
+"Argentina","Malbec","none","none","red",87,15
+"New Zealand","Sauvignon Blanc","none","none","white",88,13
+"US","Riesling","none","none","white",84,13
+"US","Merlot","none","none","red",83,22
+"Moldova","Pinot Grigio","none","none","white",83,8
+"Italy","Chardonnay","none","none","white",88,20
+"France","Syrah","none","none","red",86,28
+"France","Sauvignon Blanc","none","none","white",93,32
+"US","Merlot","oak","none","red",86,28
+"France","Sauvignon Blanc","none","none","white",86,35
+"US","Merlot","none","none","red",86,25
+"US","Pinot Noir","none","none","red",90,60
+"US","Pinot Noir","none","none","red",89,54
+"South Africa","Sauvignon Blanc","none","smoke","white",88,12

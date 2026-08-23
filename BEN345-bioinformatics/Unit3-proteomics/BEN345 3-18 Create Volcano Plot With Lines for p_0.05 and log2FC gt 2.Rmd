@@ -1,0 +1,42 @@
+---
+title: "BEN345 3-18 Create Volcano Plot With Lines for p<0.05 and log2FC > 2"
+author: "Collin McNeil"
+date: "2024-04-10"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = TRUE)
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("EnhancedVolcano")
+library(EnhancedVolcano, quietly = TRUE)
+```
+
+<!-- NOTE: this script continues from "BEN345 3-17 Read tabular File From 3-13 Into R
+and Clean Data.Rmd" and expects the `mySig3` data frame to already be in your R
+session (it was not re-read from a file here in the original coursework). To run this
+standalone, first run 3-17, or recreate it with:
+mySig3 <- read.csv('data/McNeil_significant.csv', row.names = 1) -->
+
+# simplest plot with mySig3
+```{r}
+  EnhancedVolcano(mySig3,
+    lab = rownames(mySig3),
+    x = 'log2FC',
+    y = 'pvalue')
+```
+
+# modify parameters
+```{r}
+ EnhancedVolcano(mySig3,
+    lab = rownames(mySig3),
+    x = 'log2FC',
+    y = 'pvalue',
+    title = 'Metastatic-RDEB Expression',
+    pCutoff = 0.05,
+    FCcutoff = 2,
+    pointSize = 3.0,
+    labSize = 6.0)
+```

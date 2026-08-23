@@ -1,0 +1,211 @@
+---
+title: "Week 7 Practice"
+author: "Collin McNeil"
+date: "2024-03-13"
+output: html_document
+---
+```{r}
+library(tidyverse, quietly = T)
+USLT <- read.csv("data/US_land_temps.csv")
+```
+
+# important ideas
+## sampling distributions (note: last week we worked with smapling distributions for counts; this is slightly different):
+### generaly working with sampling distributions, common tasks include:
+#### finding relative frequencies of percentages that fall above, below, or in between values
+#### computing and understanding quantiles for the sampling distribution
+#### how to write the loops to collect a simulated sampling distribution
+### chatacterisitics of a sampling distribution:
+#### it often has a normal shape
+#### the mean reflects actual percentage in population
+#### the sd tells us on average how far we are from this "correct" answer
+### know how sample size affects the characterisitics of a sampling distribution
+## the emperical region for data and its application to confidence intervals
+### explain how this emperical region for a sampling distribution allows us to pick a good "interval guess" that will contain the right answer about 95% of the time
+## given a sampling distribution for sample percentages, and a single sample percentage, know how to make in interval guess that will contain the correct answer 95% of the time (in other words, build a confidence interval)
+
+# important recipes
+## write a loop from scratch that collects sampling distribution of sample percentages from a population of categorical data
+## given a vector containing a simulated sampling distributions of sample percentages ('samp_dist_pcts') be able to:
+### compute the relative frequency of percentages below a value, above a value, or betwee two values
+### compute percentiles for the simulated sampling distribution. knowing how to use percentiles to estimate the "middle 95%" is a good use-case
+### compute summary statistics for simulated sampling distributions and comment on the shape
+## given a data frame of simulated sampling distributions, say 'samp_dist' with a variable 'pcts'. perform all the computations and visuals above as well (here, 'dplyr' tools are successful)
+
+# practicing with data
+## exercise: create a summary table that looks at the average temperature in the US (so combining all states) for each of our 'TimePeroid'
+```{r}
+US_land_temps %>%
+    group_by(TimePeriod) %>%
+    summarize(
+        mean = mean(Avg.Temp),
+        median = median(Avg.Temp),
+        stdev = sd(Avg.Temp),
+        IQR = IQR(Avg.Temp),
+        range = max(Avg.Temp) - min(Avg.Temp)
+    )
+```
+### do temperatures in the US appear to be increasing with time, based on these time periods and your summary data
+> the mean and median temperature values both increase with time
+
+### what other measures might you add to this summary table for more context? please do so and comment what you see
+## exercise: look at a comparative boxplot of average temperatures by 'TimePeroid'
+```{r}
+ggplot(data = US_land_temps,
+       aes(x = TimePeriod,
+           y = Avg.Temp))+
+    geom_boxplot()
+```
+## exercise: now visualize comparative histograms (use 'facet_wrap()') to consider the shape of the data for each time period, and check for extreme outliers
+```{r}
+ggplot(data = US_land_temps,
+       aes(x = Avg.Temp))+
+    geom_histogram(bins = 20, color = 'white')+
+    facet_wrap(vars(TimePeriod))
+```
+### does anything stand out
+> none of the shapes of data from any time period follow any shape; during the 1930-1980 time period, there were a lot of data points in the middle of the plot (clustered), but the other ones had more spread out data
+
+## exercise: suppose a person claims that the southern states will experience more warming than the northeast. filter your data frame to consider only those two regions, and then use summary tables and appropriate visuals to explore this claim
+```{r}
+filtered_USLT <- filter(US_land_temps, Region %in% c("northeast", "south"))
+```
+
+```{r}
+filtered_USLT %>%
+    group_by(Region) %>%
+    summarize(
+        mean = mean(Avg.Temp),
+        median = median(Avg.Temp),
+        stdev = sd(Avg.Temp),
+        IQR = IQR(Avg.Temp),
+        range = min(Avg.Temp)-max(Avg.Temp)
+    )
+```
+
+```{r}
+ggplot(data = filtered_USLT,
+       aes(x = Region,
+           y = Avg.Temp))+
+    geom_boxplot()
+```
+
+```{r}
+ggplot(data = filtered_USLT,
+       aes(x = Avg.Temp))+
+    geom_histogram(bins = 20, color = 'white')+
+    facet_wrap(vars(Region))
+```
+
+### after you are finished with your exploration, put together a small paragraph discussing whether there is evidence for this claim, and share your evidence. make a clear argument using summaries and visualizations
+> x
+
+# practicing with sampling distributions
+```{r}
+# NOTE (added for portability): the original file assumed 'state_membership' was
+# already loaded in the R session from an earlier class exercise. Loading it
+# explicitly here from the accompanying data/ folder so this file runs standalone.
+state_membership <- read.csv("data/state_membership.csv")
+homestate <- state_membership
+rm(state_membership)
+```
+## exercise: create a simulated sampling distribution that collects 7000 sample percentages of MA-residents where we fix the sample size to be 10. store this in a vector called 'samp_dist_10'
+```{r}
+homestate_MA <- data_frame(state = sample(c("MA")))
+```
+
+```{r}
+# if data is already expressed as a percentage, do this:
+samp_dist_10 <- numeric(7000)
+for (i in 1:7000){
+    s1 <- sample(homestate$MA, 10)
+    samp_dist_10[i] <- mean(s1)
+}
+
+# if you need to make the data into a percentage, do this:
+samp_dist_10 <- numeric(7000)
+for (i in 1:7000){
+    s1 <- sample(homestate$state, 10)
+    MA_count <- sum(s1 == "MA")
+    samp_dist_10[i] <- MA_count/10
+}
+
+print(samp_dist_10)
+```
+
+## exercise: find the mean of this sampling distribution and compare it against the actual population percentage of MA residents
+```{r}
+# mean of MA resident sampling distribution percentage:
+mean(samp_dist_10)
+# actual population percentage:
+sum(homestate$state == "MA")/nrow(homestate)
+```
+### what do you notice?
+> the simulated population percentage and actual population percentage are very similar
+
+## exercise: find the sd of this sampling distribution and comment on what this tells us about "how close" an *individual sample percentage* is to the *actual population percentage*
+```{r}
+sd(samp_dist_10)
+```
+> a standard deviation of 0.157 tells us that our data points are fairly close to the actual population percentage
+
+## exercise: visualize the sampling distribution you just created using a histogram. note: you may want to create a plotting data frame first to use with ggplot
+```{r}
+plot_df <- data.frame(
+    percentage = samp_dist_10
+)
+
+ggplot(data = plot_df,
+       aes(x = percentage))+
+    geom_histogram(bins = 10, color = 'white')
+```
+### what do you notice about the shape?
+> it is fairly normal, but there is significantly more data points around the mean, indicating a lower standard deviation
+
+## exercise: here are some computations to try:
+### suppose my sample gave a sample percentage of 0.24. from the histogram, we can see that shouldn't happen often, but how "unlucky" am I? Compute the relative frequency of sample percentages less than or equal to mine (0.24)
+```{r}
+sum(samp_dist_10 <= 0.24) / length(samp_dist_10)
+```
+### using the mean and sd of the sampling distribution, find the emperical region for the sampling distribution
+```{r}
+mean(samp_dist_10)-2*sd(samp_dist_10)
+mean(samp_dist_10)+2*sd(samp_dist_10)
+
+quantile(samp_dist_10, c(0.025, 0.975))
+```
+### in your own words, describe what this region tells us about sample percentages 
+> this region tells us where 95% of the sample percentages fall within this data set
+
+### using a percentile approach, find where the "middle" 95% of sample percentages fall for this sampling distribution
+```{r}
+
+```
+
+## exercise: my individual sample had a sample percentage of 0.24. I want to smartly guess a "region" where I think the actual population percentage is inside. If I want to be 95% confident this guess will contain the actual population percentage, what should I guess?
+```{r}
+# 1. create a simulated sampling distribution (loop):
+samp_dist_means <- numeric(7000)
+for (i in 1:7000){
+    s1 <- sample(homestate$state, 10)
+    MA_count <- sum(s1 == "MA")
+    samp_dist_means[i] <- MA_count/10
+}
+
+# 2. take the mean of the sampling distribution
+mean(samp_dist_10) # this is the best guess
+
+# 3. identify the upper and lower limits of the 95% correct guess
+
+    # lower limit:
+mean(samp_dist_10)-2*sd(samp_dist_10)
+    # upper limit:
+mean(samp_dist_10)+2*sd(samp_dist_10)
+    # or simply:
+quantile(samp_dist_10, c(-.025, 0.975))
+```
+> you should guess 43% of Endicott students are from MA
+
+
+
+

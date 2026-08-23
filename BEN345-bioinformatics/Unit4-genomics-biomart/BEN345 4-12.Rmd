@@ -1,0 +1,49 @@
+---
+title: "BEN345 4-12"
+author: "Collin McNeil"
+date: "2024-05-02"
+output: html_document
+---
+# load packages and data
+```{r setup, include=FALSE}
+library(tidyverse)
+# path fixed: originally "~/Desktop/BEN345/Unit 4/BEN345 Rproj 2/myMerge.csv" (absolute,
+# user-specific); pointed at the data/ folder shipped alongside this script
+myMerge <- read.csv("data/myMerge.csv")
+```
+
+# keep only rows for which JW has the 'associated_variant_risk_allele'
+```{r}
+# format myMerge so that 'associated_variant_risk_allele' contains only alleles
+newMerge <- myMerge %>%
+  mutate(associated_variant_risk_allele = str_extract(associated_variant_risk_allele, "[A-Z]$")) %>%
+  mutate(associated_variant_risk_allele = ifelse(is.na(associated_variant_risk_allele), "", associated_variant_risk_allele))
+
+# create a boolean vector to keep track of rows matching this rule
+tester <- vector()
+
+# use for loop to go through each row of data and compare columns 4 and 9
+for (i in 1:nrow(newMerge)){
+    tester[i] <- grepl(newMerge[i,9], newMerge[i,4])
+}
+
+# use boolean vector to filter dataframe (keep only TRUE rows)
+newMerge2 <- newMerge[tester,]
+
+# count unique rsids
+length(unique(newMerge2$rsid))
+```
+
+# bind rs8453  attributes to myMerge2
+```{r}
+# find the row with 'rs8453' in the 'rsid' column
+rs8453_row <- newMerge[newMerge$rsid == "rs8453", ]
+
+# bind the rs8453 row to the 'newMerge2' data frame
+newMerge3 <- rbind(newMerge2, rs8453_row)
+```
+
+# write 'newMerge3' to csv
+```{r}
+write.csv(newMerge3, "filteredGenotype.csv", row.names = FALSE, quote = FALSE)
+```

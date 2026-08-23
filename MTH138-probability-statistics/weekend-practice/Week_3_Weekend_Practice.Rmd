@@ -1,0 +1,102 @@
+---
+title: "MTH138 Week 3 Weekend Practice"
+author: "Collin McNeil"
+date: "2024-02-14"
+output: html_document
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+plane_crash <- read.csv("data/plane_crash.csv")
+```
+
+# We are interested in potential differences for survival in plane crashes when we compare men and women. Do men have an advantage
+```{r}
+plane_crash %>%
+  select(Sex, Survived) %>%
+  table() %>%
+  addmargins()
+```
+
+```{r}
+plane_crash %>%
+  select(Sex, Survived) %>%
+  table() %>%
+  prop.table(margin = 1) %>%
+  addmargins(margin = 2)
+```
+## there are much more males than females aboard the plane
+### because of this, a higher percentage of men lived and died when looking at the whole data set
+### when breaking it down by sex, a similar proportion of females survived (81.7%) compared to men (82.1%)
+
+# If your plan from the previous exercises did not consider FirstClass as a potential confounding variable, please consider that now. How should update your plan for analysis to consider this third variable?
+
+```{r}
+plane_crash %>%
+  select(Sex, FirstClass) %>%
+  table() %>%
+  prop.table(margin = 1) %>%
+  addmargins(margin = 2)
+```
+## 92% of females rode coach, whereas only 80% of males rode coach
+
+```{r}
+outliers <- read.csv("data/outliers.csv")
+```
+
+# Create a summary table for the salary data that shares the mean, median, standard deviation, inter-quartile range (IQR), and sample size for each company.
+
+```{r}
+outliers %>% head()
+
+outliers %>% str()
+```
+
+```{r}
+outliers %>%
+    group_by(Company) %>%
+    summarize(
+    mean.salary = mean(Salary),
+    median.salary = median(Salary),
+    standard.deviation = sd(Salary),
+    IQR = IQR(Salary),
+    sample.size = n()
+    )
+```
+
+# Based on the summary table you created, which measures of center and variation seem to imply a difference, and which are about the same?
+## mean, stdev, and IQR imply a difference; median implies the same
+
+# Complete the code below by filling in the ... that appear in the code. Your goal is to create a histogram of the salary data for each company. What do you notice about the histogram of Paulo’s Dental?
+```{r}
+ggplot(data = outliers,
+       aes(x = Company))+
+  geom_histogram(bins = 20, color = 'white')
+    facet_wrap(vars(Salary),
+               scales = "free_x")
+```
+
+
+```{r}
+ggplot(data = outliers,
+       aes(x = Company))+
+    geom_histogram(bins = 10, color="white") +
+    facet_wrap(vars(Salary))
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+

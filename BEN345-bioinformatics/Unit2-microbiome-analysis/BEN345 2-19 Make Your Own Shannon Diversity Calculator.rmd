@@ -1,0 +1,36 @@
+---
+title: "2-19 Make Your Own Shannon Diversity Calculator"
+author: "Collin McNeil"
+date: "2024-03-07"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = TRUE)
+```
+
+```{r}
+# path fixed: originally read 'Consumer_Species.csv' from the working directory;
+# pointed at the data/ folder shipped alongside this script and normalized to the
+# actual filename (consumer_species.csv)
+sRows <- read.csv('data/consumer_species.csv')
+```
+
+```{r}
+myS <- nrow(sRows) # counts number of unique species
+
+myTotal <- sum(sRows$Count) # total number of reads
+
+myP <- sRows$Count/myTotal # calculate the percentage of species
+
+myNewColumn = myP*log(myP) # make a new column takes the proportion of species and multiplies by the log of the proportion
+myNew2 = myP*(log(myP))^2 # make another column that takes the square of the log of the proportion and multiplies them by the original proportion
+
+SDI <- -1*sum(myNewColumn) # sum the proportion of species and multiply it by -1; Shannon Diversity Index output
+
+SE <- SDI/log(myS) # divide the Shannon Diversity Index value by the natural log of the total number of species; Species Evenness output
+
+myString <- paste(
+  "Shannon Diversity Index:", format(SDI, digits = 2, nsmall = 3),
+  "Evenness:", format(SE, digits = 2, nsmall = 3)) # creates a string that combines the SDI and SE metrics with their respective values to 3 decimal places
+```

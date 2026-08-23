@@ -1,0 +1,40 @@
+---
+title: "BEN345 4-09 Customize BiomaRt Using Phneotype Filter"
+author: "Collin McNeil"
+date: "2024-05-01"
+output: html_document
+---
+# load in packages and files
+```{r setup, include=FALSE}
+library(tidyverse)
+library(biomaRt)
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific);
+# pointed at the data/ folder shipped alongside this script
+data <- read.csv("data/phenotype_options.csv", header=FALSE)
+result <- read.csv("data/FilteredPhenotypes_McNeil.csv")
+```
+
+```{r}
+ensembl = useMart("ENSEMBL_MART_SNP",
+                  dataset = "hsapiens_snp")
+```
+
+```{r}
+myAttributes1 <- listAttributes(ensembl)
+
+att1 <- c('refsnp_id','phenotype_name',
+          'phenotype_description','clinical_significance',
+          'associated_variant_risk_allele','p_value','validated')
+```
+
+```{r}
+searchResults <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result, mart=ensembl)
+```
+
+```{r}
+Count_snp <- unique(searchResults$refsnp_id)
+
+write.csv(Count_snp, 'McNeil_unique.csv', row.names=FALSE, quote=FALSE)
+```

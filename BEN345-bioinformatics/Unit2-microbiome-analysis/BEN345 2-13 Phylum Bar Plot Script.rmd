@@ -1,0 +1,118 @@
+---
+title: "2-13 Phylum Bar Plot Script"
+author: "Collin McNeil"
+date: "2024-03-01"
+output: html_document
+---
+```{r}
+library(tidyverse, quietly = TRUE)
+```
+```{r}
+install.packages('tidyverse')
+library(tidyverse, quietly = TRUE)
+```
+
+# assign .tablular files to a df
+## 1 = non-consumer; 2 = consumer
+```{r}
+# non-consumer
+# path fixed: pointed at the data/ folder shipped alongside this script
+restTax1 <- read.table('data/Galaxy3-[Non-consumer__kraken2_(report)].tabular', sep="\t", fill = TRUE,colClasses=c("character","numeric"))
+
+# consumer
+restTax2 <- read.table('data/Galaxy4-[Consumer__kraken2_report_(standard)].tabular', sep="\t", fill = TRUE,colClasses=c("character","numeric"))
+```
+
+# non-consumer
+```{r}
+# step 1: # filter rows in .tabular report to only have rows without |c (class level taxonomic assignment) and then remove other extra non |p rows
+
+pRows <- restTax1[!grepl("\\|c", restTax1[["V1"]]),] #removes any rows with class or lower via '!grepl()'
+
+pRows2 <- pRows[!grepl("\\|g", pRows[["V1"]]),]  #changing to g removes any rows with genus or lower
+
+pRows3 <- pRows2[-1,] #deletes first row; if no phylum
+
+# step 2: use a for loop to reformat names in the remaining rows and get rid of any characters to the left of |p__
+
+for (i in 1:nrow(pRows3)){
+  pRows3[i,1]<-gsub("d__.*p__","",pRows3[i,1],perl=TRUE)
+}
+
+# step 3: use names() to change column headers to 'Phylum' and 'Count'
+
+names(pRows3) <- c('Phylum', 'Count')
+
+# step 4: use write.csv to export data
+
+write.csv(pRows3,"non-consumer_phylum.csv", row.names = FALSE, quote=FALSE)
+```
+
+# consumer
+```{r}
+# step 1: filter rows in .tabular report to only have rows without |c (class level taxonomic assignment) and then remove other extra non |p rows
+
+pRows4 <- restTax2[!grepl("\\|c", restTax2[["V1"]]),] # removes any rows with class or lower via '!grepl()'
+
+pRows5 <- pRows4[!grepl("\\|g", pRows4[["V1"]]),]  # changing to g removes any rows with genus or lower
+
+pRows6 <- pRows5[-1,] # deletes first row; if no phylum
+
+# step 2: use a for loop to reformat names in the remaining rows and get rid of any characters to the left of '|p__'
+
+for (i in 1:nrow(pRows6)){
+  pRows6[i,1]<-gsub("d__.*p__","",pRows6[i,1],perl=TRUE)
+}
+
+## needed to remove euks and viruses
+pRows7 <- pRows6[!grepl("d__", pRows6[["V1"]]),]
+
+# step 3: use names() to change column headers to 'Phylum' and 'Count'
+
+names(pRows7) <- c('Phylum', 'Count')
+
+# step 4: use write.csv to export data
+
+write.csv(pRows7,"consumer_phylum.csv", row.names = FALSE, quote=FALSE)
+```
+
+```{r}
+total3 <- sum(pRows3$Count)
+total7 <- sum(pRows7$Count)
+
+pRows3$Count <- pRows3$Count/total3
+pRows7$Count <- pRows7$Count/total7
+```
+
+
+# tidy
+```{r}
+Sample1 <- data.frame(Phylum = pRows3$Phylum,
+                           variable = "Sample1",
+                           value = pRows3$Count)
+Sample2 <- data.frame(Phylum = pRows7$Phylum,
+                       variable = "Sample2",
+                       value = pRows7$Count)
+myData <- bind_rows(Sample1,Sample2)
+```
+
+
+# creating a taxonomic bar plot for species
+```{r}
+p <- ggplot(myData, aes(x = variable, y = value, fill = Phylum))+
+  geom_bar(stat = "identity")+
+  theme(legend.text = element_text(color = 'red', size = 6))
+```
+
+```{r}
+sum(pRows3$Count)
+sum(pRows7$Count)
+nrow(pRows3)
+nrow(pRows7)
+```
+
+
+```{r}
+p
+```
+

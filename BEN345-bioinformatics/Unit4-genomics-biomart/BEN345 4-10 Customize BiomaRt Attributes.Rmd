@@ -1,0 +1,78 @@
+---
+title: "BEN345 4-10 Customize BiomaRt Search Attributes"
+author: "Collin McNeil"
+date: "2024-05-02"
+output: html_document
+---
+# load packages and reference database
+```{r setup, include=FALSE}
+library(tidyverse)
+library(biomaRt)
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific);
+# pointed at the data/ folder shipped alongside this script
+data <- read.csv('data/phenotype_options.csv', header=FALSE)
+```
+
+# select phenotypes containing the term autism
+```{r}
+result1<-data[str_detect(data$V1, 'Autism'), ]
+result2<-data[str_detect(data$V1, 'autism'), ]
+result3<-data[str_detect(data$V1, 'AUTISM'), ]
+```
+
+# set mart
+```{r}
+ensembl=useMart("ENSEMBL_MART_SNP",
+                dataset="hsapiens_snp")
+```
+
+# assign attributes for filter
+```{r}
+myAttributes1 <- listAttributes(ensembl)
+att1 <- c('refsnp_id', 'allele', 'associated_gene', 'phenotype_description','clinical_significance','associated_variant_risk_allele')
+```
+
+# search database using attribute filter
+```{r}
+# search by case to minimize processing time
+searchResults1 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result1, mart=ensembl)
+searchResults2 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result2, mart=ensembl)
+searchResults3 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result3, mart=ensembl)
+```
+
+# combine search results
+```{r}
+searchResults_all <- bind_rows(searchResults1, searchResults2, searchResults3)
+```
+
+# remove na and empty data values
+```{r}
+# Define the function to check for NA values and empty strings
+check_row <- function(row) !any(is.na(row) | row == "")
+
+# Apply the function to each row and store the result in a logical vector
+keep_rows <- apply(searchResults_all, 1, check_row)
+
+# Subset the data frame to keep only the desired rows
+searchResults_all_cleaned <- searchResults_all[keep_rows, ]
+```
+
+# make unique snp and unique attibutes dataframes
+```{r}
+Count_snp <- unique(searchResults_all_cleaned$refsnp_id)
+
+unique_rows <- searchResults_all_cleaned %>%
+  distinct(refsnp_id, .keep_all = TRUE)
+```
+
+# write to csv
+```{r}
+write.csv(Count_snp,'McNeil_custom_SNPs.csv',row.names=FALSE, quote = FALSE)
+write.csv(unique_rows,'McNeil_custom_attributes.csv',row.names=FALSE, quote = FALSE)
+```

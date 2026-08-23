@@ -1,0 +1,135 @@
+---
+title: "MTH138 Pre-class Activity: Using 'filter()'"
+author: "Collin McNeil"
+date: "2024-02-20"
+output: html_document
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+students <- read.csv('data/students.csv',
+                     header = T,
+                     stringsAsFactors = T)
+```
+
+# filtering rows based on quantitative conditions
+```{r}
+students %>%
+    filter(height >= 77)
+```
+
+## same thing, just no df output
+```{r}
+sum(students$height >=77)
+
+students %>%
+    filter(height >=77) %>%
+    nrow()
+```
+
+# students with height greater than/equal to 77, IQ greater than 102
+```{r}
+students %>%
+    filter(height >=77,
+           IQ >102)
+```
+
+# practice: write your own code to return a data frame where the students heights fall between 60 and 70 inches (including those values), and the IQs are are above 100
+```{r}
+filtered.students <- students %>%
+  filter(height >= 60,
+         height <= 70,
+         students$IQ > 100)
+```
+
+## add to the code above to compute how many such students exist in the data frame
+```{r}
+students %>%
+  filter(height <= 70,
+         height >= 60,
+         IQ > 100) %>%
+  nrow()
+```
+
+## add to the previous code to compute the percentage of students with these characteristics
+```{r}
+filtered.students %>%
+  table() %>%
+  prop.table()
+```
+
+# text comparisons
+
+## suppose we are only interested in studying the engineering majors. How can we include only these rows? Well, the Major should equal (==) the value of "Engineering"
+```{r}
+students %>%
+    filter(Major == "Engineering") 
+```
+
+## what if I am interesting in two or more majors? This can be tricky, because adding to the list inside filter() means we have to satisfy both conditions. So, for example, the code below will lead to an empty data frame
+```{r}
+students %>%
+    filter(Major == "Engineering",
+           Major == "Business")
+```
+
+## R provides a nice comparison operator %in%, which will check a value against a list of other values. We can create such a list by using c() and by putting the majors we want to keep inside of it (in quotes of course). Here is the code to keep the engineers and biology majors in the data frame, but no one else:
+```{r}
+students %>%
+    filter(Major %in% c("Engineering", "Biology"))
+```
+
+# using ! to flip a logical vector
+## in R, the exclamation point can serve as an operator to switch all TRUE/FALSE values of a logical vector. For example,
+```{r}
+c(1, 2, 3, 4, 5) <= 3
+```
+
+## if flipped:
+```{r}
+!(c(1, 2, 3, 4, 5) <= 3)
+```
+
+## this can be useful in many situations, but consider this follow up application. Suppose I want a data frame that includes everyone except engineers and biology majors. Well, rather than creating a longer list of all the other majors...
+```{r}
+students %>%
+    filter(
+        !(Major %in% c("Engineering","Biology"))
+    )
+```
+
+# practice exercises 
+## exercise 1: write code that will create a data frame consisting of students with IQs above 95, height at or below 68 inches, and make sure no engineering students appear in the data frame
+```{r}
+students %>%
+  filter(
+    height <= 68,
+    IQ > 95,
+    !(Major %in% c("Engineering"))
+  )
+```
+
+## exercise 2: write code that will create a data frame consisting of only of students majoring in either Math, Biology, or Business, and also have IQs between 108 and 120 (including those values)
+```{r}
+students %>%
+  filter (
+    IQ >= 108,
+    IQ <= 120,
+    (Major %in% c("Mathematics", "Biology", "Business"))
+  )
+```
+
+
+
+
+
+
+
+
+
+
+
+

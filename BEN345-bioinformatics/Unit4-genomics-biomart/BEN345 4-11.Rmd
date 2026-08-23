@@ -1,0 +1,29 @@
+---
+title: "BEN345 4-11"
+author: "Collin McNeil"
+date: "2024-05-02"
+output: html_document
+---
+# load packages and data
+```{r setup, include=FALSE}
+library(tidyverse)
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific).
+# NOTE: FormattedSNPS.csv was EXCLUDED from this repo (~31MB, over the size budget).
+# It was the student's full genome-wide 23andMe-style genotype export (rsid,
+# chromosome, position, genotype), the same format/shape as data/First100SNPs.csv but
+# not limited to the first 100 rows. Substitute your own equivalent 23andMe raw-data
+# export (or a similarly formatted SNP genotype table) at data/FormattedSNPS.csv to run
+# this script.
+allSNPs <- read_csv("data/FormattedSNPS.csv")
+searchResults <- read_csv("data/McNeil_custom_attributes.csv")
+```
+
+# merge 23andme results with Biomart results
+```{r}
+myMerge <- merge(allSNPs, searchResults, by.x='rsid', by.y='refsnp_id')
+```
+
+# write to csv
+```{r}
+write.csv(myMerge, "myMerge.csv", row.names = FALSE)
+```

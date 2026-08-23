@@ -1,0 +1,49 @@
+---
+title: "BEN345 4-07 BiomaRt for SNP Data"
+author: "Collin McNeil"
+date: "2024-04-26"
+output: html_document
+---
+```{r setup, include=FALSE}
+library(tidyverse, quietly = T)
+library(biomaRt, quietly = T) # only need to run this after first install
+```
+
+```{r}
+#List databases, click on myMarts in Environment to view options
+myMarts <- listMarts()
+
+#Select database, for assignment CHANGE to Ensembl Variation
+ensembl=useMart("ENSEMBL_MART_SNP")
+
+#List datasets, click on myDatasets in Environment to view options
+myDatasets<-listDatasets(ensembl)
+
+#Select dataset, for assignment CHANGE to short Human variants
+ensembl=useMart("ENSEMBL_MART_SNP",
+                dataset="hsapiens_snp")
+
+#List filters, click on myFilters in Environment to view options
+myFilters <- listFilters(ensembl)
+
+#Make a vector for your filters
+filter1 <- ('snp_filter')
+
+#Make a vector for the values that will go into your filter
+#Change this for the assignment to be the list of 100
+#rsids from last week
+# path fixed: pointed at the data/ folder shipped alongside this script
+mydataframe <- read.csv('data/First100SNPs.csv')
+values1 <- mydataframe$rsid
+
+#List attributes, click on myAttributes in Environment to view options
+myAttributes <- listAttributes(ensembl)
+
+#Make a variable for your attributes
+att1 <- c('refsnp_id','phenotype_name','minor_allele', 'associated_variant_risk_allele')
+
+searchResults <-getBM(att1,
+                      filters= filter1,
+                      values= values1, mart=ensembl)
+write.csv(searchResults,'First100_McNeil.csv',row.names=FALSE,quote=FALSE)
+```

@@ -1,0 +1,245 @@
+---
+title: "MTH138 Final Assessment"
+author: "Collin McNeil"
+date: "2024-05-08"
+output: html_document
+---
+```{r setup, include=FALSE}
+library(tidyverse)
+reviews <- read.csv("data/reviews.csv")
+```
+
+# data prep
+
+## remove NA values
+```{r}
+reviews1 <- reviews %>% filter(!is.na(price), !is.na(points))
+```
+
+## visualize summary statistics by 'price' and 'points
+```{r}
+reviews1 %>%
+    summarize(
+        max = max(price),
+        min = min(price),
+        mean = mean(price),
+        stdev = sd(price),
+        IQR = IQR(price),
+    )
+reviews1 %>%
+    summarize(
+        max = max(points),
+        min = min(points),
+        mean = mean(points),
+        stdev = sd(points),
+        IQR = IQR(points),
+    )
+```
+
+## visualize sample sizes by 'country', 'variety', and 'color'
+```{r}
+reviews1 %>%
+    group_by(country) %>%
+    summarize(n = n())
+reviews1 %>%
+    group_by(variety) %>%
+    summarize(n = n())
+reviews1 %>% group_by(color) %>%
+    summarize(n = n())
+```
+
+## visualize 'price' and 'points' by 'variety'
+```{r}
+ggplot(data = reviews1, aes(x = points, y = price, color = variety))+
+    geom_point()+
+    geom_smooth(formula = y~x, method = "lm", se = F)
+```
+> Merlot has a clear outlier, and Cabernet Sauvignon has a few as well; make separate plots for both
+
+```{r}
+reviews1 %>% filter(variety == "Merlot") %>%
+    ggplot(data = ., aes(x = points, y = price))+
+    geom_point()+
+    geom_smooth(formula = y~x, method = "lm", se = F)+
+    labs(title = "Merlot")
+reviews1 %>% filter(variety == "Cabernet Sauvignon") %>%
+    ggplot(data = ., aes(x = points, y = price))+
+    geom_point()+
+    geom_smooth(formula = y~x, method = "lm", se = F)+
+    labs(title = "Cabernet")
+```
+> while cabernet sauvignon has a couple clear price outliers, it tends to be fairly expensive overall anyway
+> merlot has one clear outlier
+
+# research question #1
+
+## question: is there a linear relationship between wine price ('price') and the critic rating it has ('points') for Malbec wine?
+
+## put only malbec data into a data frame
+```{r}
+malbec <- reviews1 %>% filter(variety == "Malbec")
+```
+
+## visualize malbec's 'points' and 'price' summary statistics
+```{r}
+malbec %>%
+    summarize(
+        max = max(points),
+        min = min(points),
+        mean = mean(points),
+        stdev = sd(points),
+        IQR = IQR(points),
+    )
+malbec %>%
+    summarize(
+        max = max(price),
+        min = min(price),
+        mean = mean(price),
+        stdev = sd(price),
+        IQR = IQR(price),
+    )
+```
+
+## visualize with regression line
+```{r}
+ggplot(data = malbec, aes(x = points, y = price))+
+    geom_point()+
+    geom_smooth(formula = y~x, method = "lm", se = F)
+```
+
+## form hypotheses:
+> H0: malbec price and points do NOT follow a linear relationship
+> H1 (my hypothesis): malbec price and points follow a linear relationship
+
+## run a correlation hypothesis test
+```{r}
+malbec %>% with(cor.test(price, points, alternative = "greater")) %>% tidy() %>% select(p.value)
+```
+> p-value is significantly lower than 0.05; significant positive correlation; proceed to linear regression analysis
+
+## linear regression analysis; visualization
+```{r}
+ggplot(data = malbec, aes(x = points, y = price))+
+    geom_point()+
+    geom_smooth(formula = y~x, method = "lm", se = F)
+```
+
+## linear regression model
+```{r}
+malbec.lm <- lm(price ~ points, data = malbec)
+
+malbec.lm
+
+confint(malbec.lm)
+```
+
+## hypothesis summary:
+
+> based on the slope of the regression model, for each $1 increase in malbec price, we should expect to see a 3.621 increase in critic score
+
+```{r}
+rm(malbec, malbec.lm)
+```
+
+# research question 2:
+
+## question: does wine variety impact the mean price?
+
+## visualize 'price' by 'variety'
+```{r}
+ggplot(data = reviews1, aes(x = variety, y = price))+
+    geom_boxplot()
+```
+
+## ANOVA test - assumptions check
+```{r}
+reviews1 %>% group_by(variety) %>%
+    summarize(
+        n = n(),
+        stdev = sd(price)
+    )
+```
+> Pino Grigio has less than 30 samples, and it's stdev doesn't fit the three-fold rule
+
+## omit Pino Grigio
+```{r}
+reviews2 <- reviews1 %>% filter(variety != "Pino Grigio")
+```
+
+## form hypotheses:
+> H0: mean price does not differs among wine varieties
+> H1: mean price does differ among wine varieties
+
+## now that assumptions are met, assign ANOVA to a data frame
+```{r}
+var_anova <- aov(price ~ variety, data = reviews2)
+```
+
+## see p-value
+```{r}
+var_anova %>% tidy() %>% select(p.value)
+```
+```{r}
+tukey_var <- TukeyHSD(var_anova)
+```
+
+```{r}
+tukey_var
+```
+
+
+## run pairwise post-hoc test, select for significant findings
+```{r}
+tukey_var %>% tidy() %>% select("p adj" < 0.05)
+```
+
+## hypothesis:
+> because our ANOVA output a p-value of less than 0.05, we have sufficient evidence to suggest that the mean price of the wine differs among varieties
+> after running the Tukey, we can confidently say that the mean price differs among the above (see tukey output) wine varieties
+
+```{r}
+rm(tukey_var, var_anova)
+```
+
+# research question 3:
+
+## question: does the color of wine impact it's score?
+
+> H0: red wine has a lower score than white wine
+> H1: red wine has a higher score than white wine -> "greater"
+
+## use data set with Pino Grigio omitted because it doesn't satisfy the assumptions
+```{r}
+reviews2 %>% t.test(points ~ color, data = ., alternative = "greater") %>% tidy() %>% select(p.value)
+```
+
+## hypothesis summary:
+> we do not have sufficient evidence to reject the hypothesis that red wine has a lower score than white wine (p > 0.05)
+
+# research question 4:
+
+## question: does the mean score of a wine differ by country?
+
+> H0: country of origin does not impact the mean score of the wine
+> H1: country of origin impacts the mean score of the wine
+
+## run ANOVA
+```{r}
+country_anova <- aov(points ~ country, data = reviews2)
+```
+
+## select for p-value
+```{r}
+country_anova %>% tidy() %>% select(p.value)
+```
+
+## run pairwise post-hoc test
+```{r}
+country_tukey <- TukeyHSD(country_anova)
+
+country_tukey
+```
+
+## hypothesis analysis:
+> an ANOVA concluded that there was a difference among the mean scores of countries of origin
+> of all of the countries, there was only a statistical significance found among the means of French and Argentinian-produced wine

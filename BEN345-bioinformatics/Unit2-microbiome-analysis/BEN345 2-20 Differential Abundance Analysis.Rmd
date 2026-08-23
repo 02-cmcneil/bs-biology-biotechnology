@@ -1,0 +1,48 @@
+---
+title: "BEN345 2-20 Differential Abundance Analysis.rmd"
+author: "Collin McNeil"
+date: "2024-03-08"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+install.packages("devtools")
+devtools::install_github("bryandmartin/corncob", force = TRUE)
+library(corncob)
+library(phyloseq)
+library(magrittr)
+```
+
+```{r}
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("phyloseq", force = TRUE)
+```
+
+# make ibd_phylo data set
+```{r}
+data(ibd_phylo_sample)
+data(ibd_phylo_otu)
+data(ibd_phylo_taxa)
+ibd_phylo <- phyloseq::phyloseq(phyloseq::sample_data(ibd_phylo_sample),
+                                phyloseq::otu_table(ibd_phylo_otu, taxa_are_rows = TRUE),
+                                phyloseq::tax_table(ibd_phylo_taxa))
+```
+
+```{r}
+data(ibd_phylo)
+ibd <- ibd_phylo %>%
+  tax_glom("Family")
+```
+
+```{r}
+ex7 <- differentialTest(formula = ~ activity,
+                        phi.formula = ~ 1,
+                        formula_null = ~ 1,
+                        phi.formula_null = ~ 1,
+                        data = ibd,
+                        test = "Wald", boot = FALSE,
+                        fdr_cutoff = 0.05)
+plot(ex7)
+```

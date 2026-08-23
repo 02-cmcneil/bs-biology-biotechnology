@@ -1,0 +1,221 @@
+---
+title: "BEN345 4-13"
+author: "Collin McNeil"
+date: "2024-05-03"
+output: html_document
+---
+# 4-08
+
+## load packages and data
+```{r setup, include=FALSE}
+# library(tidyverse, quietly = T)
+# library(biomaRt, quietly = T)
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific);
+# pointed at the data/ folder shipped alongside this script
+allPheno <- read.csv("data/phenotype_options.csv", header = FALSE) # phenotype database
+data <- allPheno # create duplicate to keep 'allPheno' reference
+```
+
+## filter data with 'str_detect()'
+```{r}
+# create detection pattern for 'str_detect()' for strings that contain either the term 'Autism', 'autism', or 'AUTISM'
+pattern <- "(?i)\\b(autism|AUTISM)\\b"
+
+# plug detection pattern into 'str_detect()' and assign it to a dataframe
+autism_phenos <- data[str_detect(data$V1, pattern),]
+
+# print to see if number of phenotypes matches database
+autism_phenos
+```
+
+## write filtered phenotypes dataframe to a .csv
+```{r}
+# write.csv(autism_phenos, 'FilteredPhenotypes_McNeil.csv', row.names=FALSE, quote=FALSE, col.names = header)
+```
+
+# 4-09
+
+## load data
+```{r}
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific)
+result <- read.csv("data/FilteredPhenotypes_McNeil.csv")
+```
+
+## define mart
+```{r}
+ensembl = useMart("ENSEMBL_MART_SNP",
+                  dataset = "hsapiens_snp")
+```
+
+## define attributes
+```{r}
+myAttributes1 <- listAttributes(ensembl)
+
+att1 <- c('refsnp_id','phenotype_name',
+          'phenotype_description','clinical_significance',
+          'associated_variant_risk_allele','validated')
+```
+
+## search biomart database
+```{r}
+searchResults <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result,
+                      mart=ensembl)
+```
+
+## write unique SNPs to a .csv
+```{r}
+count_snp <- unique(searchResults$refsnp_id)
+
+# write.csv(count_snp, 'McNeil_unique.csv', row.names=FALSE, quote=FALSE)
+```
+
+# 4-10
+
+## load data
+```{r}
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific)
+data <- read.csv('data/phenotype_options.csv', header=FALSE)
+```
+
+## select phenotypes containing the term autism in all letter cases
+```{r}
+# break into each case format rather than creating a single 'str_detect()' function for all syntaxes
+result1 <- data[str_detect(data$V1, 'Autism'), ]
+result2 <- data[str_detect(data$V1, 'autism'), ]
+result3 <- data[str_detect(data$V1, 'AUTISM'), ]
+# combining all 'str_detect()' letter cases resulted in too many observations
+    # queue time for 'getMB()' function would exceed 300 seconds if all were combined into one 'result'
+```
+
+## define mart
+```{r}
+ensembl=useMart("ENSEMBL_MART_SNP",
+                dataset="hsapiens_snp")
+```
+
+## define attributes
+```{r}
+myAttributes1 <- listAttributes(ensembl)
+att1 <- c('refsnp_id', 'allele', 'associated_gene', 'phenotype_description','clinical_significance','associated_variant_risk_allele')
+# reference SNP ID
+# allele
+# associated gene
+# phenotype description
+# clinical significance
+# associated variant risk allele
+```
+
+## search biomart database
+```{r}
+# search by case to minimize queue time
+searchResults1 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result1, mart=ensembl)
+searchResults2 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result2, mart=ensembl)
+searchResults3 <-getBM(att1,
+                      filters= 'phenotype_description',
+                      values= result3, mart=ensembl)
+```
+
+## combine search results
+```{r}
+searchResults_all <- bind_rows(searchResults1, searchResults2, searchResults3)
+```
+
+## creat function to remove na and empty data values
+```{r}
+# define the function to check for na values and empty strings
+check_row <- function(row) !any(is.na(row) | row == "")
+
+# apply the function to each row and store the result in a logical vector
+keep_rows <- apply(searchResults_all, 1, check_row)
+
+# subset the data frame to keep only the desired rows
+searchResults_all_cleaned <- searchResults_all[keep_rows, ]
+```
+
+## make unique snp and unique attibutes dataframes
+```{r}
+unique_snp <- unique(searchResults_all_cleaned$refsnp_id)
+
+unique_attributes <- searchResults_all_cleaned %>%
+  distinct(refsnp_id, .keep_all = TRUE)
+```
+
+## write custom SNPs and attributes to a .csv
+```{r}
+# write.csv(unique_snp,'McNeil_custom_SNPs.csv',row.names=FALSE, quote = FALSE)
+# write.csv(unique_attributes,'McNeil_custom_attributes.csv',row.names=FALSE, quote = FALSE)
+```
+
+# 4-11
+
+## load data
+```{r}
+# NOTE: FormattedSNPS.csv was EXCLUDED from this repo (~31MB, over the size budget).
+# It was the student's full genome-wide 23andMe-style genotype export (rsid,
+# chromosome, position, genotype), the same format/shape as data/First100SNPs.csv but
+# not limited to the first 100 rows. Substitute your own equivalent 23andMe raw-data
+# export (or a similarly formatted SNP genotype table) at data/FormattedSNPS.csv to run
+# this chunk.
+# path fixed: originally "~/Desktop/BEN345/Unit 4/csv/..." (absolute, user-specific)
+allSNPs <- read_csv("data/FormattedSNPS.csv")
+```
+
+## merge 23andme results with Biomart results
+```{r}
+myMerge <- merge(allSNPs, searchResults, by.x='rsid', by.y='refsnp_id')
+```
+
+## write to csv
+```{r}
+# write.csv(myMerge, "myMerge.csv", row.names = FALSE)
+```
+
+# 4-12
+
+# keep only rows for which JW has the 'associated_variant_risk_allele'
+```{r}
+# format 'myMerge' so that 'associated_variant_risk_allele' contains only alleles (uppercase letter)
+newMerge <- myMerge %>%
+  mutate(associated_variant_risk_allele = str_extract(associated_variant_risk_allele, "[A-Z]$")) %>%
+  mutate(associated_variant_risk_allele = ifelse(is.na(associated_variant_risk_allele), "", associated_variant_risk_allele))
+
+# create a boolean vector to keep track of rows matching this rule
+tester <- vector()
+
+# use for loop to go through each row of data and compare columns 4 and 9 ('genotype' and 'associated_variant_risk_allele')
+for (i in 1:nrow(newMerge)){
+    tester[i] <- grepl(newMerge[i,9], newMerge[i,4])
+}
+
+# use boolean vector to filter dataframe (keep only TRUE rows)
+newMerge2 <- newMerge[tester,]
+
+# count unique rsids
+length(unique(newMerge2$rsid))
+```
+
+# bind rs8453  attributes to myMerge2
+```{r}
+# find the row with 'rs8453' in the 'rsid' column
+rs8453_row <- newMerge[newMerge$rsid == "rs8453", ]
+
+# bind the rs8453 row to the 'newMerge2' data frame
+newMerge3 <- rbind(newMerge2, rs8453_row)
+```
+
+# write 'newMerge3' to csv
+```{r}
+# write.csv(newMerge3, "filteredGenotype.csv", row.names = FALSE, quote = FALSE)
+```
+
+# 4-13
+
+## 8 SNPs (minimum requirement) reached, no more filters need to be applied
+
+## all 'write.csv()' and 'library()' functions have been commented out

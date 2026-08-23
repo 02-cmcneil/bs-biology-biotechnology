@@ -1,0 +1,108 @@
+---
+title: "Week 5 Quiz Review"
+author: "Collin McNeil"
+date: "2024-02-21"
+output: html_document
+---
+```{r}
+library(tidyverse, quietly = TRUE)
+```
+```{r}
+install.packages("dplyr")
+```
+
+
+# practicing with data
+## practicing with the iris dataframe
+### use the usual functions to explore the iris data frame, and the run ?iris in the command line to open a data description in the “files pane” of R Studio
+```{r}
+?iris
+```
+
+```{r}
+data("iris")
+```
+
+### create a new data frame called iris2 that keeps only the Species, Petal.Width, and Sepal.Width measurements
+```{r}
+iris2 <- iris %>%
+  select(Species, Petal.Width, Sepal.Width)
+```
+
+### suppose we’re interested in comparing the sepal widths of the three species of irises in the data frame. Begin with a summary table that computes the mean, median, standard deviation, IQR, range, and sample size for each species
+```{r}
+iris2 %>%
+  group_by(Species) %>%
+  summarize(mean = mean(Sepal.Width),
+            median = median(Sepal.Width),
+            stdev = sd(Sepal.Width),
+            IQR = IQR(Sepal.Width),
+            range = (max(Sepal.Width)-min(Sepal.Width)))
+```
+
+### create a comparative boxplot for sepal widths where we compare the different species. After generating your plot, use the boxplot to describe differences between the sepal widths. Comment specifically on the variations for each species as expressed by the IQR, the centers as expressed by the medians, and other information provided by the boxplots
+```{r}
+ggplot(data = iris2,
+       aes(x = Species,
+           y = Sepal.Width))+
+  geom_boxplot()
+```
+
+#### this boxplot shows that the setosa species has the greatest sepal width based off the the median, mean, and IQR. The virginica species has the lowest IQR, indicating that the data points are fairly close to each other along the median.
+
+### based on the summary tables, do you believe that sepal width would be an effective measurement to use for differentiating between the different iris species? Why or why not? Use the information generated above to support your answer
+#### i would say that sepal width is an effective measurement to use for differentiating between CERTAIN iris species, namely the setosa species, as it has a larger overall sepal width (based off of all of the measures of center). sepal width is not a good measurement to use for differentiating between ALL iris species (e.g. versicolor and virginica have very similar measurements of center).
+
+### plot a histogram of the petal widths using ggplot. For this plot, do not separate the species; rather, keep them all together
+```{r}
+ggplot(data = iris2,
+       aes(x = Sepal.Width))+
+  geom_histogram(bins = 20, color = 'white')
+```
+
+#### how would you describe the shape of this data?
+##### the shape of this data roughly resembles a 'normal data' shape, where the bars/data points are roughly symmetrical in relation to the median, is bell-shaped, and are progressively further from the mean/median. the mean and media should be close in this data set.
+
+#### compute the mean, median, and standard deviation for all the petal widths; we will reference these measurements in the next exercise.
+```{r}
+iris2 %>%
+  summarize(mean = mean(Sepal.Width),
+            median = median(Sepal.Width),
+            stdev = sd(Sepal.Width))
+```
+
+#### based on the shape of the data, would you expect the mean to be bigger or smaller than the median? Explain your answer and reasoning.
+##### the mean and mean should be roughly the same as the median, as the shape of the data (when not categorized) follows a normal data (bell-shaped) distribution
+
+### now generate histograms of the petal widths for each species. Feel free to play around with bins, and the scales = "free_x" inside facet_wrap(), to generate a picture that gives you a nice sense of the shapes
+```{r}
+ggplot(data = iris2,
+       aes(x = Petal.Width,
+           fill = Species)) +
+  geom_histogram(bins = 20, color = 'white') +
+  facet_wrap(vars(Species), scales = "free_x")
+```
+
+### using logical vectors, find the following:
+#### the number of irises in the data frame that have a sepal width above 3.2 inches
+```{r}
+sum(iris2$Sepal.Width > 3.2)
+```
+
+#### the percentage of irises in the data frame that have a petal width below 1.43 inches
+```{r}
+(sum(iris2$Petal.Width < 1.43))/(sum(iris2$Petal.Width))*100
+```
+
+
+
+
+
+
+
+
+
+
+
+
+

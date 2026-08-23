@@ -1,0 +1,117 @@
+---
+title: "Mon, 4/8 Pre-class Activity"
+author: "Collin McNeil"
+date: "2024-04-08"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse, quietly = T)
+library(broom)
+library(DescTools)
+College <- read.csv('data/College.csv')
+```
+
+# important ideas
+
+## specifics of hypothesis tests
+> new terminology includes: null hypothesis (H0), alternative hypothesis (H1), and significance interval (alpha)
+
+### assumption required for hypothesis tests of means:
+> our tweak (t-distribution) is automatically applied, but know if you shouldn't process because of small sample sizes and non-normal population measurements
+
+### assumptions requred for hypothesis tests of percentages:
+> potential "tweaks" if teh assumptions are not met
+
+## specifics of confidence intervals
+> new terminology includes: confidence level and critical values
+
+### assumptions required for CIs involving means:
+> our tweak (t-distribution) is automatically applied, but know if you shouldn't proceed because of small sampls sizes and non-normal population measurements
+
+### assumptions for CIs involving percentages:
+> potential "tweaks" if the assumptions are not met
+
+# important recipies
+## review creating summary tables for quantitative and categorical data
+## review creating visualizations for quantitative and categorical data
+## review 'select()" and 'filter()' data to prepare for your analysis
+## know the shortcut codes
+### hypothesis tests:
+> checking assumptions and getting a P-value for a claim about a mean
+> checking assumptions and getting a P-value for a claim about a percentage
+> running the appropriate "tweak" if the assumptions are not met
+
+### confidence intervals
+> checking assumptions and computing a confidence interval for a population mean
+> checking assumptions and computing a confidence interval for a population percentage
+> running the appropriate "tweak" if the assumptions are not met
+
+# practice work
+
+## exercise: we'll begin by creating some new variable. using 'mutate()' add three variables to this data frame:
+### 'AcceptRate': the acceptance rate for each school, computed by dividing 'Accept' by the 'Apps'
+### 'high.SF.Ratio': a categorical variable set to 'high' when the S.F.Ratio variable is above 16.5, and 'other' in the other case. use 'ifelse()' to make sure the levels/categories of this variable follow those names
+### 'CheapSchool': that looks at 'Outstate' (the out of state tuition) and assigns 'Yes' to schools with an out-of-state tuition under 6200, and 'No' to schools with a larger out-of-state tuition
+
+
+```{r}
+College2 <- College %>%
+    mutate(
+        AcceptRate = Accept/Apps,
+        high.SF.Ratio = ifelse(S.F.Ratio > 16.5, "high", "other"),
+        CheapSchool = ifelse(Outstate < 6200, "Yes", "No")
+    )
+```
+
+## exercise: create a visual that will help you answer the question: do schools with a 'high' student-to-faculty ratio have lower graduation rates?
+```{r}
+ggplot(data = College2,
+       aes(x = high.SF.Ratio,
+           y = Grad.Rate))+
+    geom_boxplot()
+```
+> yes, schools with a 'high' student-to-faculty ratio have slightly lower graduation rates
+
+## create a visual that compare the percentage of institutions with 'high' student-to-faculty ratios among private and public universities
+```{r}
+ggplot(data = College2,
+       aes(x = Private,
+           fill = high.SF.Ratio))+
+    geom_bar(position = "fill")
+```
+> a higher percentage of public schools haver a high SF ratio
+
+# hypothesis tests and confidence intervals
+## exercise: check the apppropriate assumptions, then compute a confidence interval estimating the mean acceptance rate for only institutions with a 'high' SF ratio. use a confidence interval of 96%. if a "tweak" is necessary and available, use it. write a clear conclusion about what this confidence interval tells you
+```{r}
+ggplot(data = College2,
+       aes(x = AcceptRate))+
+    geom_histogram(bins = 15, color = 'white')+
+    facet_wrap(vars(Private))+
+    labs(title = "Private Institution",
+         x = "Acceptance Rate",
+         y = "Count")
+```
+
+# hypothesis tests and confidence intervals
+## exercise: check the appropriate assumption, and then compute a confidence interval estimating the mean acceptance rate for only institutions with a 'high' SF ratio. use a confidence interval of 96%. if a "tweak" is necessary and available, use it. write a clear conclusion about what this confidence interval tells you
+> 1.) check assumptions
+
+```{r}
+College2 %>% group_by(Private) %>%
+    summarize(sample.size = n())
+```
+
+> 2.) calculate SE
+
+```{r}
+sd(AcceptRate == "Yes")/sqrt(n())
+```
+
+
+
+
+
+

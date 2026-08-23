@@ -1,0 +1,27 @@
+Class,Count
+d__Bacteria|p__Firmicutes|c__Bacilli,5081
+d__Bacteria|p__Firmicutes|c__Negativicutes,339
+d__Bacteria|p__Firmicutes|c__Clostridia,14
+d__Bacteria|p__Firmicutes|c__Erysipelotrichia,6
+d__Bacteria|p__Firmicutes|c__Tissierellia,1
+d__Bacteria|p__Actinobacteria|c__Actinobacteria,235
+d__Bacteria|p__Tenericutes|c__Mollicutes,2
+d__Bacteria|p__Proteobacteria|c__Gammaproteobacteria,831
+d__Bacteria|p__Proteobacteria|c__Betaproteobacteria,225
+d__Bacteria|p__Proteobacteria|c__Epsilonproteobacteria,13
+d__Bacteria|p__Proteobacteria|c__Deltaproteobacteria,1
+d__Bacteria|p__Proteobacteria|c__Alphaproteobacteria,4
+d__Bacteria|p__Proteobacteria|c__Oligoflexia,1
+d__Bacteria|p__Bacteroidetes|c__Bacteroidia,52
+d__Bacteria|p__Bacteroidetes|c__Flavobacteriia,15
+d__Bacteria|p__Bacteroidetes|c__Cytophagia,5
+d__Bacteria|p__Bacteroidetes|c__Sphingobacteriia,3
+d__Bacteria|p__Fusobacteria|c__Fusobacteriia,73
+d__Bacteria|p__Candidatus Saccharibacteria|c__Candidatus Saccharimonia,7
+d__Bacteria|p__Kiritimatiellaeota|c__Kiritimatiellae,3
+d__Bacteria|p__Planctomycetes|c__Candidatus Brocadiae,1
+d__Bacteria|p__Nitrospirae|c__Nitrospira,2
+d__Bacteria|p__Deferribacteres|c__Deferribacteres,1
+d__Bacteria|p__Spirochaetes|c__Spirochaetia,1
+d__Eukaryota|k__Metazoa|p__Chordata|c__Mammalia,17
+d__Viruses|p__Uroviricota|c__Caudoviricetes,6
